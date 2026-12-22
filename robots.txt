@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wanderingbread0.github.io/notes/sitemap.xml

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pilcrow: privacy policy</title>
+<meta name="description" content="Pilcrow collects nothing. What is encrypted, what is not, and when something leaves your device.">
+<link rel="canonical" href="https://wanderingbread0.github.io/notes/pilcrow/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Just Notes and Pilcrow">
+<meta property="og:title" content="Pilcrow: privacy policy">
+<meta property="og:description" content="Pilcrow collects nothing. What is encrypted, what is not, and when something leaves your device.">
+<meta property="og:url" content="https://wanderingbread0.github.io/notes/pilcrow/privacy/">
+<meta property="og:image" content="https://wanderingbread0.github.io/notes/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Just Notes on paper, Pilcrow on slate: two notes apps, one plain, the other locked">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15171c" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/pilcrow.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/pilcrow-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/pilcrow-180.png">
+<link rel="preload" href="../../assets/fonts/slate-bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body class="slate pale">
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top in">
+  <a class="name" href="../../">Just Notes <span class="amp">&amp;</span> Pilcrow</a>
+  <nav aria-label="Main">
+    <a href="../../just-notes/">Just Notes</a>
+    <a href="../../pilcrow/">Pilcrow</a>
+    <a href="../../#compare">Comparison</a>
+    <a href="../../#questions">Questions</a>
+  </nav>
+</header>
+<main id="main">
+<article class="policy in"><div class="prose">
+<h1>Pilcrow: privacy policy</h1>
+<p class="soft">For the Android and the Windows app. 22&nbsp;December&nbsp;2026</p>
+<p class="short">Pilcrow collects nothing. There is no account and no Pilcrow server. Your notes are encrypted on your device, and the maker can’t read them.</p>
+
+<h2>What is collected</h2>
+<p>Nothing. The app contains no advertising, no tracking and no crash reporting. The maker never receives your notes, files, passwords or anything about how you use the app.</p>
+
+<h2>What is stored on your device</h2>
+<p><strong>Encrypted with your password:</strong> notes with their titles, tags and dates, logins, attached files, reminders, earlier versions, deleted notes, templates and smart views. If you use a server of your own, its address and password are encrypted too.</p>
+<p><strong>Not encrypted:</strong> the number, size and dates of the files, the app’s settings, the time of each reminder (your device needs it to notify you), and the name, e-mail address and contacts you enter in the PGP tools.</p>
+<p>If you turn on the PIN or the fingerprint, a protected copy of the key to your notes is kept in the device’s secure storage. Your fingerprint itself stays with the system. Pilcrow never sees it.</p>
+<p>Pilcrow has not been checked by outside security experts.</p>
+
+<h2>When something leaves Pilcrow or your device</h2>
+<p>Only through something you set up or tap:</p>
+<ul>
+<li><strong>Backups.</strong> The file is encrypted and goes where you send it.</li>
+<li><strong>Export and sharing.</strong> Notes exported as Markdown or shared as text are <strong>not encrypted</strong>, and passwords in them are readable. A single note can also be shared as an encrypted file.</li>
+<li><strong>Files you open in another app.</strong> That app gets a readable copy. Copies of files you attach, import, open or share can also stay in the device’s temporary storage until the system clears it.</li>
+<li><strong>Copying.</strong> What you copy, such as a password, is on the clipboard, where other programs may read it. Pilcrow tries to clear a copied password after 45 seconds. On Android that only works while Pilcrow is on the screen, and Windows can keep it in its clipboard history.</li>
+<li><strong>Home screen.</strong> If you pin a note to the Android home screen, its title can be read there without unlocking Pilcrow.</li>
+<li><strong>Your own server.</strong> You can enter the address of a WebDAV server, a kind of online storage. Pilcrow then copies encrypted notes and reminders there, and automatic backups if they are switched on. Whoever runs the server sees your internet address and the names, number, size and dates of the files, but can’t read what is in them. The files of your notes have random names. The copied notes are not a backup: at the moment, another device can’t open them. For that, make an encrypted backup.</li>
+<li><strong>Your own network.</strong> If you start a connection to another device with Pilcrow, encrypted files go directly to that device. Others on the network can see that the two are connected. This does not keep the notes on two devices the same yet.</li>
+<li><strong>Dictation.</strong> If you tap “Dictate”, your device’s speech service turns your voice into text. On many Android phones that is Google’s service, which may send the sound to its servers. Pilcrow gets only the text and keeps no recording.</li>
+<li><strong>Links.</strong> A link you tap opens in your browser.</li>
+</ul>
+<p>Android’s cloud backup is switched off for Pilcrow. On Windows, the encrypted files are in your Documents folder, so a program that backs up that folder, such as OneDrive, copies them too.</p>
+
+<h2>What the Android app asks for</h2>
+<dl class="perm">
+<div><dt>Notifications, vibration</dt><dd>To show your reminders. They only say “Reminder” and “Tap to view”.</dd></div>
+<div><dt>Exact alarms</dt><dd>So that reminders come on time.</dd></div>
+<div><dt>Start after a reboot</dt><dd>To set your reminders again after the phone was restarted.</dd></div>
+<div><dt>Fingerprint or face</dt><dd>To unlock Pilcrow, if you turn that on.</dd></div>
+<div><dt>Microphone</dt><dd>Only for dictation.</dd></div>
+<div><dt>Network</dt><dd>Only for your own server and for connecting two devices.</dd></div>
+</dl>
+<p>It does not ask for your location, contacts, camera or all your files.</p>
+
+<h2>Deleting</h2>
+<p>Deleted notes stay in the trash for 30 days, or until you empty it. If you uninstall the Android app, everything it stored is deleted. Backups, exports and copies on your own server stay where you put them.</p>
+<p>On Windows, the encrypted files stay in the folder <code>Documents\pilcrow</code> until you delete them. The app’s settings and, if you used a PIN or fingerprint, the protected copy of the key can stay behind too. Switch the PIN and fingerprint off before you uninstall, and that copy is deleted.</p>
+
+<h2>If you forget your password</h2>
+<p>The maker can’t reset it and can’t recover your notes. <a href="../#forgotten">What you can do</a></p>
+
+<h2>Children</h2>
+<p>The app collects nothing from anyone, and that includes children.</p>
+
+<h2>This website</h2>
+<p>These pages set no cookies, contain no trackers and load nothing from other companies. They are hosted by GitHub, which <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">logs the IP addresses of visitors</a> for security.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be at this address, with a new date.</p>
+<h2>Contact</h2>
+<p>The app is made by WanderingBread0. For questions about privacy, <a href="https://github.com/WanderingBread0/notes/issues">write on GitHub</a>. Everyone can read what is written there, so please leave private things out.</p>
+</div></article>
+</main>
+<footer class="slate deep foot">
+  <div class="in">
+    <div>
+      <p>A question, or something that doesn’t work? <a href="https://github.com/WanderingBread0/notes/issues">Write to the maker on GitHub</a>.</p>
+      <p class="soft">You need a free GitHub account for that, and everyone can read what you write there, so leave private things out.</p>
+    </div>
+    <ul>
+      <li><a href="../../just-notes/">Just Notes</a></li>
+      <li><a href="../../pilcrow/">Pilcrow</a></li>
+    </ul>
+    <ul>
+      <li><a href="../../just-notes/privacy/">Just Notes privacy policy</a></li>
+      <li><a href="../../pilcrow/privacy/">Pilcrow privacy policy</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
