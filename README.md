@@ -47,11 +47,17 @@ The site only says what was true in the code on 22 December 2026 (Just Notes 0.1
 - The copy on someone's own server can be opened on another device: Pilcrow privacy policy ("Your own server", "Your own network").
 - An iPhone, Mac or web version comes out: home page (comparison), both app pages.
 
-The facts about Simplenote and Standard Notes were checked on 22 December 2026. When you check them again, change that date in `index.html` (twice in the comparison) and in `pilcrow/index.html` (once).
+- Pilcrow gets charts, tables or links between notes: Pilcrow page ("Everything it can do", "What it does not do").
+
+## The comparison
+
+It has two parts: an overview of all apps with five questions, and a table that shows Just Notes, Pilcrow and the app the visitor chooses. The choice works without JavaScript: every app has a radio button, and `assets/site.css` hides the columns of the others. To add an app, add its button, its column (class `o` and a short name), its list of sources, its row in the overview, and its short name in `site.css`.
+
+The facts about the other apps were checked on 22 December 2026. When you check them again, change that date in `index.html` (twice in the comparison) and in `pilcrow/index.html` (once). Prices and free plans change most often.
 
 ## New screenshots
 
-Keep the names and sizes: phones 720 x 1558, windows 1600 x 1047, saved as `.webp`. If a different note is open in the picture, change the `alt` text in the page too.
+Keep the names and sizes: phones 720 x 1558, windows 1600 x 1047, the three cut-outs about reminders (`pilcrow-remind-1` to `-3`) 800 x 889, saved as `.webp`. If a different note is open in the picture, change the `alt` text in the page too.
 
 ## Contact
 

@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Just Notes and Pilcrow: two notes apps for Android and Windows</title>
-<meta name="description" content="Just Notes keeps every note as an ordinary text file. Pilcrow encrypts your notes with a password. See which one is for you, and how they compare.">
+<meta name="description" content="Just Notes keeps every note as an ordinary text file. Pilcrow encrypts your notes and reminds you of anything you highlight. See how they compare with the apps most people use.">
 <link rel="canonical" href="https://wanderingbread0.github.io/notes/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Just Notes and Pilcrow">
 <meta property="og:title" content="Just Notes and Pilcrow: two notes apps for Android and Windows">
-<meta property="og:description" content="Just Notes keeps every note as an ordinary text file. Pilcrow encrypts your notes with a password. See which one is for you, and how they compare.">
+<meta property="og:description" content="Just Notes keeps every note as an ordinary text file. Pilcrow encrypts your notes and reminds you of anything you highlight. See how they compare with the apps most people use.">
 <meta property="og:url" content="https://wanderingbread0.github.io/notes/">
 <meta property="og:image" content="https://wanderingbread0.github.io/notes/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Just Notes on paper, Pilcrow on slate: two notes apps, one plain, the other locked">
+<meta property="og:image:alt" content="Just Notes on paper, Pilcrow on slate: two notes apps, one plain, the other private">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#fffdf8" media="(prefers-color-scheme: light)">
@@ -38,9 +38,9 @@
 </header>
 <main id="main">
 <div class="lead in">
-  <h1><span>Two notes apps.</span> <span>One is <em class="plain">plain</em>,</span> <span>the other is <em class="locked">locked</em>.</span></h1>
+  <h1><span>Two notes apps.</span> <span>One is <em class="plain">plain</em>,</span> <span>the other is <em class="private">private</em>.</span></h1>
   <div class="say">
-    <p>Just Notes keeps every note as an ordinary text file. Pilcrow encrypts your notes, so the files can’t be read without your password. Both are for Android and Windows.</p>
+    <p>Just Notes keeps every note as an ordinary text file. Pilcrow encrypts your notes, so the files can’t be read without your password, and it reminds you of anything you highlight in them. Both are for Android and Windows.</p>
     <!-- CHANGE WHEN THE APPS CAN BE DOWNLOADED: replace these sentences and add the links. -->
     <p class="status">Both apps are still being tested, so you can’t download them yet. When you can get them, the links will be on this page.</p>
   </div>
@@ -71,7 +71,8 @@
         <h4>Pick it if you want</h4>
         <ul class="ticks">
           <li>notes that stay unreadable without your password</li>
-          <li>headings, checklists, reminders and attached files</li>
+          <li>a reminder for any words you highlight</li>
+          <li>headings, checklists and attached files</li>
           <li>a place for logins, with a password maker</li>
         </ul>
         <p class="but">Nobody can reset your password, so you need to keep a backup.</p>
@@ -96,6 +97,22 @@ The network is called pinecone, the password is on the card behind the clock. If
   </div>
 </section>
 
+<section class="slate remind" aria-labelledby="remind">
+  <div class="in">
+    <div>
+      <h2 id="remind"><span>Highlight anything.</span> <span>Get reminded of it.</span></h2>
+      <p>A reminder in Pilcrow doesn’t have to be about a whole note. Highlight a word, a line of a checklist or a whole paragraph, and choose when to hear about it: <mark>Book the blood test for January</mark>, tomorrow.</p>
+      <p>In five minutes, in three hours, or on any day and time you like. Once, or again every day, week or month.</p>
+      <p class="soft">The notification only says “Reminder”. What you highlighted stays inside Pilcrow.</p>
+      <a class="go" href="pilcrow/#remind">How it works, step by step</a>
+    </div>
+    <div class="stack">
+      <div class="bit"><img src="assets/shots/pilcrow-remind-1.webp" width="800" height="889" alt="A note in Pilcrow. The line “Book the blood test for January” is highlighted, and the button “Remind me about selection” above it is lit" loading="lazy" decoding="async"></div>
+      <div class="bit"><img src="assets/shots/pilcrow-remind-2.webp" width="800" height="889" alt="The choice that opens: In 5 minutes, In 15 minutes, In 30 minutes, In 1 hour, In 3 hours, Tomorrow, or Pick date and time" loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+</section>
+
 <section class="desk" aria-label="Both apps on a computer">
   <div class="in">
     <figure>
@@ -112,48 +129,376 @@ The network is called pinecone, the password is on the card behind the clock. If
 <section class="slate pale versus" id="compare" aria-labelledby="versus">
   <div class="in">
     <div class="head">
-      <h2 id="versus">Compared with Simplenote and Standard Notes</h2>
-      <p>Both are well-known apps, and both do things these two can’t. The small numbers lead to the sources.</p>
+      <h2 id="versus">Compared with the apps most people use</h2>
+      <p>Eight of the most used notes apps, and two that are closer to ours. All of them do things these two can’t.</p>
     </div>
+    <!-- Made by tools/compare.py on the maker's PC from one list of facts. Small changes can also be made here by hand. -->
+    <div class="glance">
+<table role="table">
+<caption class="skipcap">Twelve notes apps and five questions</caption>
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col"><span class="skipcap">App</span></th><th role="columnheader" scope="col">No account needed</th><th role="columnheader" scope="col">Unreadable without your password</th><th role="columnheader" scope="col">Works without the internet</th><th role="columnheader" scope="col">Reminders for a single line</th><th role="columnheader" scope="col">Same notes on all your devices</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row" class=j><th role="rowheader" scope="row">Just Notes</th><td role="cell" class=y><b>Yes</b></td><td role="cell" class=n>No</td><td role="cell" class=y><b>Yes</b></td><td role="cell" class=n>No</td><td role="cell" class=n>No</td></tr>
+<tr role="row" class=p><th role="rowheader" scope="row">Pilcrow</th><td role="cell" class=y><b>Yes</b></td><td role="cell" class=y><b>Yes</b></td><td role="cell" class=y><b>Yes</b></td><td role="cell" class=y><b>Yes</b></td><td role="cell" class=n>Not yet</td></tr>
+<tr role="row"><th role="rowheader" scope="row">Google Keep</th><td role="cell" class=n>No</td><td role="cell" class=n>No</td><td role="cell" class=h><b>Partly</b></td><td role="cell" class=n>No</td><td role="cell" class=y><b>Yes</b></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Apple Notes</th><td role="cell" class=y><b>Yes</b></td><td role="cell" class=h><b>Partly</b></td><td role="cell" class=y><b>Yes</b></td><td role="cell" class=h><b>Partly</b></td><td role="cell" class=y><b>Yes</b></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Samsung Notes</th><td role="cell" class=y><b>Yes</b></td><td role="cell" class=h><b>Partly</b></td><td role="cell" class=y><b>Yes</b></td><td role="cell" class=n>No</td><td role="cell" class=h><b>Partly</b></td></tr>
+<tr role="row"><th role="rowheader" scope="row">OneNote</th><td role="cell" class=n>No</td><td role="cell" class=h><b>Partly</b></td><td role="cell" class=y><b>Yes</b></td><td role="cell" class=h><b>Partly</b></td><td role="cell" class=y><b>Yes</b></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Evernote</th><td role="cell" class=n>No</td><td role="cell" class=n>No</td><td role="cell" class=h><b>Partly</b></td><td role="cell" class=h><b>Partly</b></td><td role="cell" class=h><b>Partly</b></td></tr>
+<tr role="row"><th role="rowheader" scope="row">ColorNote</th><td role="cell" class=y><b>Yes</b></td><td role="cell" class=n>No</td><td role="cell" class=y><b>Yes</b></td><td role="cell" class=n>No</td><td role="cell" class=h><b>Partly</b></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Notion</th><td role="cell" class=n>No</td><td role="cell" class=n>No</td><td role="cell" class=h><b>Partly</b></td><td role="cell" class=y><b>Yes</b></td><td role="cell" class=y><b>Yes</b></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Obsidian</th><td role="cell" class=y><b>Yes</b></td><td role="cell" class=h><b>Partly</b></td><td role="cell" class=y><b>Yes</b></td><td role="cell" class=h><b>Partly</b></td><td role="cell" class=h><b>Partly</b></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Simplenote</th><td role="cell" class=n>No</td><td role="cell" class=n>No</td><td role="cell" class=y><b>Yes</b></td><td role="cell" class=n>No</td><td role="cell" class=y><b>Yes</b></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Standard Notes</th><td role="cell" class=y><b>Yes</b></td><td role="cell" class=y><b>Yes</b></td><td role="cell" class=y><b>Yes</b></td><td role="cell" class=n>No</td><td role="cell" class=y><b>Yes</b></td></tr>
+</tbody>
+</table>
+    </div>
+    <fieldset class="with">
+      <legend>Compare in detail with</legend>
+      <input type="radio" name="with" id="with-keep" checked><label for="with-keep">Google Keep</label>
+      <input type="radio" name="with" id="with-apple"><label for="with-apple">Apple Notes</label>
+      <input type="radio" name="with" id="with-samsung"><label for="with-samsung">Samsung Notes</label>
+      <input type="radio" name="with" id="with-onenote"><label for="with-onenote">OneNote</label>
+      <input type="radio" name="with" id="with-evernote"><label for="with-evernote">Evernote</label>
+      <input type="radio" name="with" id="with-colornote"><label for="with-colornote">ColorNote</label>
+      <input type="radio" name="with" id="with-notion"><label for="with-notion">Notion</label>
+      <input type="radio" name="with" id="with-obsidian"><label for="with-obsidian">Obsidian</label>
+      <input type="radio" name="with" id="with-simplenote"><label for="with-simplenote">Simplenote</label>
+      <input type="radio" name="with" id="with-standard"><label for="with-standard">Standard Notes</label>
+    </fieldset>
     <!-- CHANGE WHEN THE APPS CAN BE DOWNLOADED: the rows “Can you get it today?” and “Price”. -->
     <div class="vs">
 <table role="table">
-<caption class="skipcap">Just Notes and Pilcrow compared with Simplenote and Standard Notes</caption>
-<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Checked 22 December 2026</th><th role="columnheader" scope="col" class=j>Just Notes</th><th role="columnheader" scope="col" class=p>Pilcrow</th><th role="columnheader" scope="col">Simplenote</th><th role="columnheader" scope="col">Standard Notes</th></tr></thead>
+<caption class="skipcap">Just Notes and Pilcrow compared with the app you chose</caption>
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Checked 22 December 2026</th><th role="columnheader" scope="col" class=j>Just Notes</th><th role="columnheader" scope="col" class=p>Pilcrow</th><th role="columnheader" scope="col" class="o keep">Google Keep</th><th role="columnheader" scope="col" class="o apple">Apple Notes</th><th role="columnheader" scope="col" class="o samsung">Samsung Notes</th><th role="columnheader" scope="col" class="o onenote">OneNote</th><th role="columnheader" scope="col" class="o evernote">Evernote</th><th role="columnheader" scope="col" class="o colornote">ColorNote</th><th role="columnheader" scope="col" class="o notion">Notion</th><th role="columnheader" scope="col" class="o obsidian">Obsidian</th><th role="columnheader" scope="col" class="o simplenote">Simplenote</th><th role="columnheader" scope="col" class="o standard">Standard Notes</th></tr></thead>
 <tbody role="rowgroup">
-<tr role="row"><th role="rowheader" scope="row">Can you get it today?</th><td role="cell" class=j data-app="Just Notes"><span>Not yet, it is being tested</span></td><td role="cell" class=p data-app="Pilcrow"><span>Not yet, it is being tested</span></td><td role="cell" data-app="Simplenote"><span>Yes. Its staff call it “no longer in active development”, with the basics kept running<sup><a href="#source-4" aria-label="Source 4">4</a></sup></span></td><td role="cell" data-app="Standard Notes"><span>Yes. It has belonged to Proton since 2024<sup><a href="#source-6" aria-label="Source 6">6</a><a href="#source-13" aria-label="Source 13">13</a></sup></span></td></tr>
-<tr role="row"><th role="rowheader" scope="row">Price</th><td role="cell" class=j data-app="Just Notes"><span>Not set yet. Testing is free</span></td><td role="cell" class=p data-app="Pilcrow"><span>Not set yet. Testing is free</span></td><td role="cell" data-app="Simplenote"><span>Free<sup><a href="#source-2" aria-label="Source 2">2</a></sup></span></td><td role="cell" data-app="Standard Notes"><span>Free plan. Paid plans cost $90 or $120 a year<sup><a href="#source-5" aria-label="Source 5">5</a></sup></span></td></tr>
-<tr role="row"><th role="rowheader" scope="row">Runs on</th><td role="cell" class=j data-app="Just Notes"><span>Android, Windows. Not on iPhone or Mac, not in a browser</span></td><td role="cell" class=p data-app="Pilcrow"><span>Android, Windows. Not on iPhone or Mac, not in a browser</span></td><td role="cell" data-app="Simplenote"><span>Android, iPhone, Windows, Mac, Linux and in a browser<sup><a href="#source-1" aria-label="Source 1">1</a></sup></span></td><td role="cell" data-app="Standard Notes"><span>Android, iPhone, Windows, Mac, Linux and in a browser<sup><a href="#source-6" aria-label="Source 6">6</a></sup></span></td></tr>
-<tr role="row"><th role="rowheader" scope="row">Account</th><td role="cell" class=j data-app="Just Notes"><span>None</span></td><td role="cell" class=p data-app="Pilcrow"><span>None</span></td><td role="cell" data-app="Simplenote"><span>Required<sup><a href="#source-2" aria-label="Source 2">2</a></sup></span></td><td role="cell" data-app="Standard Notes"><span>Needed for sync, not for use on one device<sup><a href="#source-7" aria-label="Source 7">7</a></sup></span></td></tr>
-<tr role="row"><th role="rowheader" scope="row">Same notes on all your devices</th><td role="cell" class=j data-app="Just Notes"><span>No</span></td><td role="cell" class=p data-app="Pilcrow"><span>Not yet</span></td><td role="cell" data-app="Simplenote"><span>Yes<sup><a href="#source-1" aria-label="Source 1">1</a></sup></span></td><td role="cell" data-app="Standard Notes"><span>Yes, on every plan<sup><a href="#source-5" aria-label="Source 5">5</a></sup></span></td></tr>
-<tr role="row"><th role="rowheader" scope="row">Where your notes are</th><td role="cell" class=j data-app="Just Notes"><span>On your device. Android’s own backup can keep a copy</span></td><td role="cell" class=p data-app="Pilcrow"><span>On your device</span></td><td role="cell" data-app="Simplenote"><span>On its servers, with a copy on each device<sup><a href="#source-2" aria-label="Source 2">2</a><a href="#source-3" aria-label="Source 3">3</a></sup></span></td><td role="cell" data-app="Standard Notes"><span>On its servers, with a copy on each device. Without an account, only on your device<sup><a href="#source-5" aria-label="Source 5">5</a><a href="#source-7" aria-label="Source 7">7</a></sup></span></td></tr>
-<tr role="row"><th role="rowheader" scope="row">Unreadable without your password</th><td role="cell" class=j data-app="Just Notes"><span>No</span></td><td role="cell" class=p data-app="Pilcrow"><span>Yes. If you turn on a PIN or fingerprint, that opens the app too</span></td><td role="cell" data-app="Simplenote"><span>No. Encrypted on the way, but not on its servers<sup><a href="#source-2" aria-label="Source 2">2</a></sup></span></td><td role="cell" data-app="Standard Notes"><span>Yes with an account. Without one, only if you set a passcode<sup><a href="#source-7" aria-label="Source 7">7</a><a href="#source-8" aria-label="Source 8">8</a></sup></span></td></tr>
-<tr role="row"><th role="rowheader" scope="row">Checked by outside security experts</th><td role="cell" class=j data-app="Just Notes"><span>No</span></td><td role="cell" class=p data-app="Pilcrow"><span>No</span></td><td role="cell" data-app="Simplenote"><span>None mentioned on its help page<sup><a href="#source-2" aria-label="Source 2">2</a></sup></span></td><td role="cell" data-app="Standard Notes"><span>Yes, four times from 2017 to 2022<sup><a href="#source-11" aria-label="Source 11">11</a></sup></span></td></tr>
-<tr role="row"><th role="rowheader" scope="row">Source code anyone can read</th><td role="cell" class=j data-app="Just Notes"><span>No</span></td><td role="cell" class=p data-app="Pilcrow"><span>No</span></td><td role="cell" data-app="Simplenote"><span>Yes<sup><a href="#source-3" aria-label="Source 3">3</a></sup></span></td><td role="cell" data-app="Standard Notes"><span>Yes<sup><a href="#source-12" aria-label="Source 12">12</a></sup></span></td></tr>
-<tr role="row"><th role="rowheader" scope="row">Headings, bold, checklists</th><td role="cell" class=j data-app="Just Notes"><span>No, only plain text</span></td><td role="cell" class=p data-app="Pilcrow"><span>Yes</span></td><td role="cell" data-app="Simplenote"><span>Checklists with a button. Headings and bold through Markdown, signs you type such as **bold**<sup><a href="#source-2" aria-label="Source 2">2</a></sup></span></td><td role="cell" data-app="Standard Notes"><span>With a paid plan, from $90 a year<sup><a href="#source-5" aria-label="Source 5">5</a></sup></span></td></tr>
-<tr role="row"><th role="rowheader" scope="row">Pictures and files</th><td role="cell" class=j data-app="Just Notes"><span>No</span></td><td role="cell" class=p data-app="Pilcrow"><span>Yes, up to 50 MB each</span></td><td role="cell" data-app="Simplenote"><span>No<sup><a href="#source-2" aria-label="Source 2">2</a></sup></span></td><td role="cell" data-app="Standard Notes"><span>With the $120 a year plan<sup><a href="#source-9" aria-label="Source 9">9</a></sup></span></td></tr>
-<tr role="row"><th role="rowheader" scope="row">Reminders</th><td role="cell" class=j data-app="Just Notes"><span>No</span></td><td role="cell" class=p data-app="Pilcrow"><span>Yes</span></td><td role="cell" data-app="Simplenote"><span>None listed on its help page<sup><a href="#source-2" aria-label="Source 2">2</a></sup></span></td><td role="cell" data-app="Standard Notes"><span>No<sup><a href="#source-10" aria-label="Source 10">10</a></sup></span></td></tr>
-<tr role="row"><th role="rowheader" scope="row">Earlier versions of a note</th><td role="cell" class=j data-app="Just Notes"><span>No</span></td><td role="cell" class=p data-app="Pilcrow"><span>Up to 20, for 90 days</span></td><td role="cell" data-app="Simplenote"><span>Yes, in most of its apps<sup><a href="#source-1" aria-label="Source 1">1</a><a href="#source-2" aria-label="Source 2">2</a></sup></span></td><td role="cell" data-app="Standard Notes"><span>This session only. A year or more with a paid plan<sup><a href="#source-5" aria-label="Source 5">5</a></sup></span></td></tr>
-<tr role="row"><th role="rowheader" scope="row">Notes as ordinary text files</th><td role="cell" class=j data-app="Just Notes"><span>Yes on Windows, by export on Android</span></td><td role="cell" class=p data-app="Pilcrow"><span>By export</span></td><td role="cell" data-app="Simplenote"><span>By export, but not from the iPhone app or the Mac App Store one<sup><a href="#source-2" aria-label="Source 2">2</a></sup></span></td><td role="cell" data-app="Standard Notes"><span>By export<sup><a href="#source-5" aria-label="Source 5">5</a></sup></span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Can you get it today?</th><td role="cell" class=j data-app="Just Notes"><span>Not yet, it is being tested</span></td><td role="cell" class=p data-app="Pilcrow"><span>Not yet, it is being tested</span></td>
+<td role="cell" class="o keep" data-app="Google Keep"><span>Yes<sup><a href="#keep-1" aria-label="Google Keep, source 1">1</a><a href="#keep-2" aria-label="Google Keep, source 2">2</a></sup></span></td>
+<td role="cell" class="o apple" data-app="Apple Notes"><span>Yes, it comes with iPhone, iPad and Mac<sup><a href="#apple-1" aria-label="Apple Notes, source 1">1</a><a href="#apple-2" aria-label="Apple Notes, source 2">2</a></sup></span></td>
+<td role="cell" class="o samsung" data-app="Samsung Notes"><span>Yes, for Samsung phones and tablets<sup><a href="#samsung-1" aria-label="Samsung Notes, source 1">1</a></sup></span></td>
+<td role="cell" class="o onenote" data-app="OneNote"><span>Yes<sup><a href="#onenote-2" aria-label="OneNote, source 2">2</a><a href="#onenote-4" aria-label="OneNote, source 4">4</a></sup></span></td>
+<td role="cell" class="o evernote" data-app="Evernote"><span>Yes<sup><a href="#evernote-1" aria-label="Evernote, source 1">1</a></sup></span></td>
+<td role="cell" class="o colornote" data-app="ColorNote"><span>Yes<sup><a href="#colornote-1" aria-label="ColorNote, source 1">1</a></sup></span></td>
+<td role="cell" class="o notion" data-app="Notion"><span>Yes<sup><a href="#notion-1" aria-label="Notion, source 1">1</a></sup></span></td>
+<td role="cell" class="o obsidian" data-app="Obsidian"><span>Yes<sup><a href="#obsidian-4" aria-label="Obsidian, source 4">4</a></sup></span></td>
+<td role="cell" class="o simplenote" data-app="Simplenote"><span>Yes. Its staff call it “no longer in active development”, with the basics kept running<sup><a href="#simplenote-4" aria-label="Simplenote, source 4">4</a></sup></span></td>
+<td role="cell" class="o standard" data-app="Standard Notes"><span>Yes. It has belonged to Proton since 2024<sup><a href="#standard-2" aria-label="Standard Notes, source 2">2</a><a href="#standard-9" aria-label="Standard Notes, source 9">9</a></sup></span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Price</th><td role="cell" class=j data-app="Just Notes"><span>Not set yet. Testing is free</span></td><td role="cell" class=p data-app="Pilcrow"><span>Not set yet. Testing is free</span></td>
+<td role="cell" class="o keep" data-app="Google Keep"><span>Free<sup><a href="#keep-2" aria-label="Google Keep, source 2">2</a></sup></span></td>
+<td role="cell" class="o apple" data-app="Apple Notes"><span>Free. 5 GB of space online are free too, more costs from $0.99 a month<sup><a href="#apple-3" aria-label="Apple Notes, source 3">3</a></sup></span></td>
+<td role="cell" class="o samsung" data-app="Samsung Notes"><span>Free. Some AI features may cost extra<sup><a href="#samsung-2" aria-label="Samsung Notes, source 2">2</a></sup></span></td>
+<td role="cell" class="o onenote" data-app="OneNote"><span>Free with 5 GB of space. More comes with a paid Microsoft plan<sup><a href="#onenote-2" aria-label="OneNote, source 2">2</a><a href="#onenote-3" aria-label="OneNote, source 3">3</a></sup></span></td>
+<td role="cell" class="o evernote" data-app="Evernote"><span>Free for up to 50 notes. Paid plans cost $99 or $249.99 a year<sup><a href="#evernote-2" aria-label="Evernote, source 2">2</a><a href="#evernote-3" aria-label="Evernote, source 3">3</a></sup></span></td>
+<td role="cell" class="o colornote" data-app="ColorNote"><span>Free, with extras you can pay for<sup><a href="#colornote-1" aria-label="ColorNote, source 1">1</a></sup></span></td>
+<td role="cell" class="o notion" data-app="Notion"><span>Free up to 5,000 paragraphs or list items. The next plan is $10 a month, paid yearly<sup><a href="#notion-1" aria-label="Notion, source 1">1</a><a href="#notion-2" aria-label="Notion, source 2">2</a></sup></span></td>
+<td role="cell" class="o obsidian" data-app="Obsidian"><span>Free. Its own sync costs extra, from $4 a month paid yearly<sup><a href="#obsidian-2" aria-label="Obsidian, source 2">2</a><a href="#obsidian-3" aria-label="Obsidian, source 3">3</a></sup></span></td>
+<td role="cell" class="o simplenote" data-app="Simplenote"><span>Free<sup><a href="#simplenote-2" aria-label="Simplenote, source 2">2</a></sup></span></td>
+<td role="cell" class="o standard" data-app="Standard Notes"><span>Free plan. Paid plans cost $90 or $120 a year<sup><a href="#standard-1" aria-label="Standard Notes, source 1">1</a></sup></span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Runs on</th><td role="cell" class=j data-app="Just Notes"><span>Android, Windows. Not on iPhone or Mac, not in a browser</span></td><td role="cell" class=p data-app="Pilcrow"><span>Android, Windows. Not on iPhone or Mac, not in a browser</span></td>
+<td role="cell" class="o keep" data-app="Google Keep"><span>Android and iPhone. On computers in a browser<sup><a href="#keep-1" aria-label="Google Keep, source 1">1</a><a href="#keep-2" aria-label="Google Keep, source 2">2</a><a href="#keep-3" aria-label="Google Keep, source 3">3</a></sup></span></td>
+<td role="cell" class="o apple" data-app="Apple Notes"><span>iPhone, iPad and Mac. Elsewhere in a browser<sup><a href="#apple-1" aria-label="Apple Notes, source 1">1</a></sup></span></td>
+<td role="cell" class="o samsung" data-app="Samsung Notes"><span>Samsung phones and tablets, and Windows, best on Samsung’s own laptops<sup><a href="#samsung-1" aria-label="Samsung Notes, source 1">1</a><a href="#samsung-3" aria-label="Samsung Notes, source 3">3</a><a href="#samsung-4" aria-label="Samsung Notes, source 4">4</a></sup></span></td>
+<td role="cell" class="o onenote" data-app="OneNote"><span>Android, iPhone, Windows, Mac and in a browser<sup><a href="#onenote-1" aria-label="OneNote, source 1">1</a></sup></span></td>
+<td role="cell" class="o evernote" data-app="Evernote"><span>Android, iPhone, Windows, Mac and in a browser<sup><a href="#evernote-4" aria-label="Evernote, source 4">4</a></sup></span></td>
+<td role="cell" class="o colornote" data-app="ColorNote"><span>Android only<sup><a href="#colornote-2" aria-label="ColorNote, source 2">2</a></sup></span></td>
+<td role="cell" class="o notion" data-app="Notion"><span>Android, iPhone, Windows, Mac and in a browser<sup><a href="#notion-3" aria-label="Notion, source 3">3</a></sup></span></td>
+<td role="cell" class="o obsidian" data-app="Obsidian"><span>Android, iPhone, Windows, Mac and Linux<sup><a href="#obsidian-4" aria-label="Obsidian, source 4">4</a></sup></span></td>
+<td role="cell" class="o simplenote" data-app="Simplenote"><span>Android, iPhone, Windows, Mac, Linux and in a browser<sup><a href="#simplenote-1" aria-label="Simplenote, source 1">1</a></sup></span></td>
+<td role="cell" class="o standard" data-app="Standard Notes"><span>Android, iPhone, Windows, Mac, Linux and in a browser<sup><a href="#standard-2" aria-label="Standard Notes, source 2">2</a></sup></span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Account</th><td role="cell" class=j data-app="Just Notes"><span>None</span></td><td role="cell" class=p data-app="Pilcrow"><span>None</span></td>
+<td role="cell" class="o keep" data-app="Google Keep"><span>Required, a Google account<sup><a href="#keep-4" aria-label="Google Keep, source 4">4</a></sup></span></td>
+<td role="cell" class="o apple" data-app="Apple Notes"><span>Needed for sync, not for notes on one device<sup><a href="#apple-1" aria-label="Apple Notes, source 1">1</a><a href="#apple-4" aria-label="Apple Notes, source 4">4</a></sup></span></td>
+<td role="cell" class="o samsung" data-app="Samsung Notes"><span>Not needed for writing. Needed for sync and for locking notes<sup><a href="#samsung-2" aria-label="Samsung Notes, source 2">2</a><a href="#samsung-4" aria-label="Samsung Notes, source 4">4</a></sup></span></td>
+<td role="cell" class="o onenote" data-app="OneNote"><span>Required, a free Microsoft account<sup><a href="#onenote-4" aria-label="OneNote, source 4">4</a></sup></span></td>
+<td role="cell" class="o evernote" data-app="Evernote"><span>Required<sup><a href="#evernote-5" aria-label="Evernote, source 5">5</a></sup></span></td>
+<td role="cell" class="o colornote" data-app="ColorNote"><span>Not needed. A Google account for online backup and sync<sup><a href="#colornote-1" aria-label="ColorNote, source 1">1</a><a href="#colornote-3" aria-label="ColorNote, source 3">3</a></sup></span></td>
+<td role="cell" class="o notion" data-app="Notion"><span>Required<sup><a href="#notion-4" aria-label="Notion, source 4">4</a></sup></span></td>
+<td role="cell" class="o obsidian" data-app="Obsidian"><span>Not needed. Only for its paid sync<sup><a href="#obsidian-1" aria-label="Obsidian, source 1">1</a><a href="#obsidian-6" aria-label="Obsidian, source 6">6</a></sup></span></td>
+<td role="cell" class="o simplenote" data-app="Simplenote"><span>Required<sup><a href="#simplenote-2" aria-label="Simplenote, source 2">2</a></sup></span></td>
+<td role="cell" class="o standard" data-app="Standard Notes"><span>Needed for sync, not for use on one device<sup><a href="#standard-3" aria-label="Standard Notes, source 3">3</a></sup></span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Same notes on all your devices</th><td role="cell" class=j data-app="Just Notes"><span>No</span></td><td role="cell" class=p data-app="Pilcrow"><span>Not yet</span></td>
+<td role="cell" class="o keep" data-app="Google Keep"><span>Yes<sup><a href="#keep-1" aria-label="Google Keep, source 1">1</a></sup></span></td>
+<td role="cell" class="o apple" data-app="Apple Notes"><span>Yes, on Apple devices<sup><a href="#apple-5" aria-label="Apple Notes, source 5">5</a></sup></span></td>
+<td role="cell" class="o samsung" data-app="Samsung Notes"><span>Yes, between Samsung devices and a Windows PC<sup><a href="#samsung-2" aria-label="Samsung Notes, source 2">2</a><a href="#samsung-4" aria-label="Samsung Notes, source 4">4</a></sup></span></td>
+<td role="cell" class="o onenote" data-app="OneNote"><span>Yes<sup><a href="#onenote-1" aria-label="OneNote, source 1">1</a></sup></span></td>
+<td role="cell" class="o evernote" data-app="Evernote"><span>With a paid plan. The free one is for one device at a time<sup><a href="#evernote-6" aria-label="Evernote, source 6">6</a></sup></span></td>
+<td role="cell" class="o colornote" data-app="ColorNote"><span>Yes, between Android devices, once a day or when you ask for it<sup><a href="#colornote-4" aria-label="ColorNote, source 4">4</a></sup></span></td>
+<td role="cell" class="o notion" data-app="Notion"><span>Yes, on every plan<sup><a href="#notion-5" aria-label="Notion, source 5">5</a></sup></span></td>
+<td role="cell" class="o obsidian" data-app="Obsidian"><span>With its paid sync, or through a cloud folder of your own<sup><a href="#obsidian-5" aria-label="Obsidian, source 5">5</a><a href="#obsidian-6" aria-label="Obsidian, source 6">6</a></sup></span></td>
+<td role="cell" class="o simplenote" data-app="Simplenote"><span>Yes<sup><a href="#simplenote-1" aria-label="Simplenote, source 1">1</a></sup></span></td>
+<td role="cell" class="o standard" data-app="Standard Notes"><span>Yes, on every plan<sup><a href="#standard-1" aria-label="Standard Notes, source 1">1</a></sup></span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Where your notes are</th><td role="cell" class=j data-app="Just Notes"><span>On your device. Android’s own backup can keep a copy</span></td><td role="cell" class=p data-app="Pilcrow"><span>On your device</span></td>
+<td role="cell" class="o keep" data-app="Google Keep"><span>On Google’s servers, with a copy in the phone app<sup><a href="#keep-5" aria-label="Google Keep, source 5">5</a><a href="#keep-6" aria-label="Google Keep, source 6">6</a></sup></span></td>
+<td role="cell" class="o apple" data-app="Apple Notes"><span>On Apple’s servers, or only on your device if you choose that<sup><a href="#apple-4" aria-label="Apple Notes, source 4">4</a><a href="#apple-5" aria-label="Apple Notes, source 5">5</a></sup></span></td>
+<td role="cell" class="o samsung" data-app="Samsung Notes"><span>On your device, and with sync also on Samsung’s servers<sup><a href="#samsung-2" aria-label="Samsung Notes, source 2">2</a><a href="#samsung-5" aria-label="Samsung Notes, source 5">5</a></sup></span></td>
+<td role="cell" class="o onenote" data-app="OneNote"><span>On Microsoft’s servers, with a copy on each device<sup><a href="#onenote-1" aria-label="OneNote, source 1">1</a></sup></span></td>
+<td role="cell" class="o evernote" data-app="Evernote"><span>On its servers. Computers also keep a full copy<sup><a href="#evernote-7" aria-label="Evernote, source 7">7</a><a href="#evernote-8" aria-label="Evernote, source 8">8</a></sup></span></td>
+<td role="cell" class="o colornote" data-app="ColorNote"><span>On your phone, and with online backup also on servers its maker rents<sup><a href="#colornote-5" aria-label="ColorNote, source 5">5</a></sup></span></td>
+<td role="cell" class="o notion" data-app="Notion"><span>On its servers, usually in the United States<sup><a href="#notion-6" aria-label="Notion, source 6">6</a></sup></span></td>
+<td role="cell" class="o obsidian" data-app="Obsidian"><span>On your device, as ordinary files<sup><a href="#obsidian-7" aria-label="Obsidian, source 7">7</a></sup></span></td>
+<td role="cell" class="o simplenote" data-app="Simplenote"><span>On its servers, with a copy on each device<sup><a href="#simplenote-2" aria-label="Simplenote, source 2">2</a><a href="#simplenote-3" aria-label="Simplenote, source 3">3</a></sup></span></td>
+<td role="cell" class="o standard" data-app="Standard Notes"><span>On its servers, with a copy on each device. Without an account, only on your device<sup><a href="#standard-1" aria-label="Standard Notes, source 1">1</a><a href="#standard-3" aria-label="Standard Notes, source 3">3</a></sup></span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Works without the internet</th><td role="cell" class=j data-app="Just Notes"><span>Yes, always</span></td><td role="cell" class=p data-app="Pilcrow"><span>Yes</span></td>
+<td role="cell" class="o keep" data-app="Google Keep"><span>In the phone app, but not in a browser<sup><a href="#keep-6" aria-label="Google Keep, source 6">6</a></sup></span></td>
+<td role="cell" class="o apple" data-app="Apple Notes"><span>Yes for notes kept on the device. For the others, Apple doesn’t say<sup><a href="#apple-4" aria-label="Apple Notes, source 4">4</a></sup></span></td>
+<td role="cell" class="o samsung" data-app="Samsung Notes"><span>Yes<sup><a href="#samsung-2" aria-label="Samsung Notes, source 2">2</a></sup></span></td>
+<td role="cell" class="o onenote" data-app="OneNote"><span>Yes, in its apps<sup><a href="#onenote-1" aria-label="OneNote, source 1">1</a></sup></span></td>
+<td role="cell" class="o evernote" data-app="Evernote"><span>Yes on computers. On phones, only notes you have downloaded<sup><a href="#evernote-8" aria-label="Evernote, source 8">8</a></sup></span></td>
+<td role="cell" class="o colornote" data-app="ColorNote"><span>Yes<sup><a href="#colornote-1" aria-label="ColorNote, source 1">1</a></sup></span></td>
+<td role="cell" class="o notion" data-app="Notion"><span>In its apps, for pages you downloaded before<sup><a href="#notion-7" aria-label="Notion, source 7">7</a></sup></span></td>
+<td role="cell" class="o obsidian" data-app="Obsidian"><span>Yes<sup><a href="#obsidian-5" aria-label="Obsidian, source 5">5</a></sup></span></td>
+<td role="cell" class="o simplenote" data-app="Simplenote"><span>Yes, once you have signed in and downloaded your notes<sup><a href="#simplenote-2" aria-label="Simplenote, source 2">2</a></sup></span></td>
+<td role="cell" class="o standard" data-app="Standard Notes"><span>Yes<sup><a href="#standard-3" aria-label="Standard Notes, source 3">3</a></sup></span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Unreadable without your password</th><td role="cell" class=j data-app="Just Notes"><span>No</span></td><td role="cell" class=p data-app="Pilcrow"><span>Yes. If you turn on a PIN or fingerprint, that opens the app too</span></td>
+<td role="cell" class="o keep" data-app="Google Keep"><span>No. Encrypted on Google’s servers, but not with a key that only you have<sup><a href="#keep-7" aria-label="Google Keep, source 7">7</a></sup></span></td>
+<td role="cell" class="o apple" data-app="Apple Notes"><span>Notes you lock are. All of them if you turn on Advanced Data Protection<sup><a href="#apple-6" aria-label="Apple Notes, source 6">6</a><a href="#apple-7" aria-label="Apple Notes, source 7">7</a></sup></span></td>
+<td role="cell" class="o samsung" data-app="Samsung Notes"><span>Only notes you lock. Whether Samsung could read them, it doesn’t say<sup><a href="#samsung-2" aria-label="Samsung Notes, source 2">2</a><a href="#samsung-6" aria-label="Samsung Notes, source 6">6</a></sup></span></td>
+<td role="cell" class="o onenote" data-app="OneNote"><span>Only sections you lock with a password<sup><a href="#onenote-5" aria-label="OneNote, source 5">5</a><a href="#onenote-6" aria-label="OneNote, source 6">6</a></sup></span></td>
+<td role="cell" class="o evernote" data-app="Evernote"><span>No. With a paid plan you can encrypt pieces of text, on a computer<sup><a href="#evernote-4" aria-label="Evernote, source 4">4</a><a href="#evernote-9" aria-label="Evernote, source 9">9</a></sup></span></td>
+<td role="cell" class="o colornote" data-app="ColorNote"><span>No. You can lock single notes with a password, but it doesn’t say how they are protected<sup><a href="#colornote-6" aria-label="ColorNote, source 6">6</a></sup></span></td>
+<td role="cell" class="o notion" data-app="Notion"><span>No. Encrypted on its servers, but not with a key that only you have<sup><a href="#notion-8" aria-label="Notion, source 8">8</a><a href="#notion-9" aria-label="Notion, source 9">9</a></sup></span></td>
+<td role="cell" class="o obsidian" data-app="Obsidian"><span>What its paid sync stores online is. The files on your device are not<sup><a href="#obsidian-8" aria-label="Obsidian, source 8">8</a></sup></span></td>
+<td role="cell" class="o simplenote" data-app="Simplenote"><span>No. Encrypted on the way, but not on its servers<sup><a href="#simplenote-2" aria-label="Simplenote, source 2">2</a></sup></span></td>
+<td role="cell" class="o standard" data-app="Standard Notes"><span>Yes with an account. Without one, only if you set a passcode<sup><a href="#standard-3" aria-label="Standard Notes, source 3">3</a><a href="#standard-4" aria-label="Standard Notes, source 4">4</a></sup></span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Checked by outside security experts</th><td role="cell" class=j data-app="Just Notes"><span>No</span></td><td role="cell" class=p data-app="Pilcrow"><span>No</span></td>
+<td role="cell" class="o keep" data-app="Google Keep"><span>Yes, for the version Google sells to businesses<sup><a href="#keep-8" aria-label="Google Keep, source 8">8</a></sup></span></td>
+<td role="cell" class="o apple" data-app="Apple Notes"><span>Yes, iCloud is checked every year. Notes isn’t named<sup><a href="#apple-8" aria-label="Apple Notes, source 8">8</a></sup></span></td>
+<td role="cell" class="o samsung" data-app="Samsung Notes"><span>Its phone division has certificates. They don’t name Samsung Notes<sup><a href="#samsung-7" aria-label="Samsung Notes, source 7">7</a></sup></span></td>
+<td role="cell" class="o onenote" data-app="OneNote"><span>Yes, for Microsoft’s Office and OneDrive at work. OneNote isn’t named<sup><a href="#onenote-7" aria-label="OneNote, source 7">7</a></sup></span></td>
+<td role="cell" class="o evernote" data-app="Evernote"><span>Yes, every year. Its reports are not public<sup><a href="#evernote-7" aria-label="Evernote, source 7">7</a></sup></span></td>
+<td role="cell" class="o colornote" data-app="ColorNote"><span>None found on its website</span></td>
+<td role="cell" class="o notion" data-app="Notion"><span>Yes, every year<sup><a href="#notion-8" aria-label="Notion, source 8">8</a></sup></span></td>
+<td role="cell" class="o obsidian" data-app="Obsidian"><span>Yes, its apps and its sync. The reports are public<sup><a href="#obsidian-9" aria-label="Obsidian, source 9">9</a></sup></span></td>
+<td role="cell" class="o simplenote" data-app="Simplenote"><span>None mentioned on its help page<sup><a href="#simplenote-2" aria-label="Simplenote, source 2">2</a></sup></span></td>
+<td role="cell" class="o standard" data-app="Standard Notes"><span>Yes, four times from 2017 to 2022<sup><a href="#standard-7" aria-label="Standard Notes, source 7">7</a></sup></span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Source code anyone can read</th><td role="cell" class=j data-app="Just Notes"><span>No</span></td><td role="cell" class=p data-app="Pilcrow"><span>No</span></td>
+<td role="cell" class="o keep" data-app="Google Keep"><span>No<sup><a href="#keep-9" aria-label="Google Keep, source 9">9</a></sup></span></td>
+<td role="cell" class="o apple" data-app="Apple Notes"><span>No<sup><a href="#apple-9" aria-label="Apple Notes, source 9">9</a></sup></span></td>
+<td role="cell" class="o samsung" data-app="Samsung Notes"><span>None that we could find</span></td>
+<td role="cell" class="o onenote" data-app="OneNote"><span>No<sup><a href="#onenote-8" aria-label="OneNote, source 8">8</a></sup></span></td>
+<td role="cell" class="o evernote" data-app="Evernote"><span>No<sup><a href="#evernote-5" aria-label="Evernote, source 5">5</a></sup></span></td>
+<td role="cell" class="o colornote" data-app="ColorNote"><span>No<sup><a href="#colornote-7" aria-label="ColorNote, source 7">7</a></sup></span></td>
+<td role="cell" class="o notion" data-app="Notion"><span>No<sup><a href="#notion-10" aria-label="Notion, source 10">10</a></sup></span></td>
+<td role="cell" class="o obsidian" data-app="Obsidian"><span>No<sup><a href="#obsidian-10" aria-label="Obsidian, source 10">10</a></sup></span></td>
+<td role="cell" class="o simplenote" data-app="Simplenote"><span>Yes<sup><a href="#simplenote-3" aria-label="Simplenote, source 3">3</a></sup></span></td>
+<td role="cell" class="o standard" data-app="Standard Notes"><span>Yes<sup><a href="#standard-8" aria-label="Standard Notes, source 8">8</a></sup></span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Headings, bold, checklists</th><td role="cell" class=j data-app="Just Notes"><span>No, only plain text</span></td><td role="cell" class=p data-app="Pilcrow"><span>Yes</span></td>
+<td role="cell" class="o keep" data-app="Google Keep"><span>Yes<sup><a href="#keep-10" aria-label="Google Keep, source 10">10</a></sup></span></td>
+<td role="cell" class="o apple" data-app="Apple Notes"><span>Yes<sup><a href="#apple-10" aria-label="Apple Notes, source 10">10</a></sup></span></td>
+<td role="cell" class="o samsung" data-app="Samsung Notes"><span>Yes, depending on the device and the version<sup><a href="#samsung-8" aria-label="Samsung Notes, source 8">8</a></sup></span></td>
+<td role="cell" class="o onenote" data-app="OneNote"><span>Yes<sup><a href="#onenote-9" aria-label="OneNote, source 9">9</a></sup></span></td>
+<td role="cell" class="o evernote" data-app="Evernote"><span>Yes<sup><a href="#evernote-10" aria-label="Evernote, source 10">10</a></sup></span></td>
+<td role="cell" class="o colornote" data-app="ColorNote"><span>Checklists and highlight colors. No headings or bold in its list of features<sup><a href="#colornote-1" aria-label="ColorNote, source 1">1</a><a href="#colornote-8" aria-label="ColorNote, source 8">8</a></sup></span></td>
+<td role="cell" class="o notion" data-app="Notion"><span>Yes<sup><a href="#notion-11" aria-label="Notion, source 11">11</a></sup></span></td>
+<td role="cell" class="o obsidian" data-app="Obsidian"><span>Yes, with signs you type such as **bold**, or from a menu<sup><a href="#obsidian-11" aria-label="Obsidian, source 11">11</a></sup></span></td>
+<td role="cell" class="o simplenote" data-app="Simplenote"><span>Checklists with a button. Headings and bold through Markdown, signs you type such as **bold**<sup><a href="#simplenote-2" aria-label="Simplenote, source 2">2</a></sup></span></td>
+<td role="cell" class="o standard" data-app="Standard Notes"><span>With a paid plan, from $90 a year<sup><a href="#standard-1" aria-label="Standard Notes, source 1">1</a></sup></span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Pictures and files</th><td role="cell" class=j data-app="Just Notes"><span>No</span></td><td role="cell" class=p data-app="Pilcrow"><span>Yes, up to 50 MB each</span></td>
+<td role="cell" class="o keep" data-app="Google Keep"><span>Pictures, drawings and voice recordings<sup><a href="#keep-11" aria-label="Google Keep, source 11">11</a></sup></span></td>
+<td role="cell" class="o apple" data-app="Apple Notes"><span>Yes<sup><a href="#apple-11" aria-label="Apple Notes, source 11">11</a></sup></span></td>
+<td role="cell" class="o samsung" data-app="Samsung Notes"><span>Pictures, videos, voice recordings and PDFs<sup><a href="#samsung-2" aria-label="Samsung Notes, source 2">2</a><a href="#samsung-9" aria-label="Samsung Notes, source 9">9</a></sup></span></td>
+<td role="cell" class="o onenote" data-app="OneNote"><span>Yes, up to about 50 MB each<sup><a href="#onenote-10" aria-label="OneNote, source 10">10</a></sup></span></td>
+<td role="cell" class="o evernote" data-app="Evernote"><span>Yes, up to 200 MB each. 1 GB in all on the free plan<sup><a href="#evernote-11" aria-label="Evernote, source 11">11</a><a href="#evernote-12" aria-label="Evernote, source 12">12</a></sup></span></td>
+<td role="cell" class="o colornote" data-app="ColorNote"><span>None in its list of features<sup><a href="#colornote-8" aria-label="ColorNote, source 8">8</a></sup></span></td>
+<td role="cell" class="o notion" data-app="Notion"><span>Yes. Up to 5 MB each on the free plan, 5 GB on paid ones<sup><a href="#notion-12" aria-label="Notion, source 12">12</a></sup></span></td>
+<td role="cell" class="o obsidian" data-app="Obsidian"><span>Yes<sup><a href="#obsidian-12" aria-label="Obsidian, source 12">12</a></sup></span></td>
+<td role="cell" class="o simplenote" data-app="Simplenote"><span>No<sup><a href="#simplenote-2" aria-label="Simplenote, source 2">2</a></sup></span></td>
+<td role="cell" class="o standard" data-app="Standard Notes"><span>With the $120 a year plan<sup><a href="#standard-5" aria-label="Standard Notes, source 5">5</a></sup></span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Reminders</th><td role="cell" class=j data-app="Just Notes"><span>No</span></td><td role="cell" class=p data-app="Pilcrow"><span>Yes, for any words you highlight in a note</span></td>
+<td role="cell" class="o keep" data-app="Google Keep"><span>For a whole note. The alert comes from Google Tasks or Calendar<sup><a href="#keep-12" aria-label="Google Keep, source 12">12</a></sup></span></td>
+<td role="cell" class="o apple" data-app="Apple Notes"><span>Not by itself. Newer iPhones can send selected text to Apple’s Reminders app<sup><a href="#apple-12" aria-label="Apple Notes, source 12">12</a></sup></span></td>
+<td role="cell" class="o samsung" data-app="Samsung Notes"><span>For a whole note, through Samsung’s Reminder app<sup><a href="#samsung-2" aria-label="Samsung Notes, source 2">2</a></sup></span></td>
+<td role="cell" class="o onenote" data-app="OneNote"><span>For words you select, but only on Windows with Outlook installed<sup><a href="#onenote-11" aria-label="OneNote, source 11">11</a><a href="#onenote-12" aria-label="OneNote, source 12">12</a></sup></span></td>
+<td role="cell" class="o evernote" data-app="Evernote"><span>For a whole note, or for a task inside it<sup><a href="#evernote-13" aria-label="Evernote, source 13">13</a><a href="#evernote-14" aria-label="Evernote, source 14">14</a></sup></span></td>
+<td role="cell" class="o colornote" data-app="ColorNote"><span>For a whole note, once or repeating<sup><a href="#colornote-1" aria-label="ColorNote, source 1">1</a></sup></span></td>
+<td role="cell" class="o notion" data-app="Notion"><span>For any line: you type @remind and a time. They can’t repeat yet<sup><a href="#notion-13" aria-label="Notion, source 13">13</a></sup></span></td>
+<td role="cell" class="o obsidian" data-app="Obsidian"><span>Not built in. An add-on can do it for a line, but without phone notifications<sup><a href="#obsidian-13" aria-label="Obsidian, source 13">13</a></sup></span></td>
+<td role="cell" class="o simplenote" data-app="Simplenote"><span>None listed on its help page<sup><a href="#simplenote-2" aria-label="Simplenote, source 2">2</a></sup></span></td>
+<td role="cell" class="o standard" data-app="Standard Notes"><span>No<sup><a href="#standard-6" aria-label="Standard Notes, source 6">6</a></sup></span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Earlier versions of a note</th><td role="cell" class=j data-app="Just Notes"><span>No</span></td><td role="cell" class=p data-app="Pilcrow"><span>Up to 20, for 90 days</span></td>
+<td role="cell" class="o keep" data-app="Google Keep"><span>Only to download, on a computer<sup><a href="#keep-13" aria-label="Google Keep, source 13">13</a></sup></span></td>
+<td role="cell" class="o apple" data-app="Apple Notes"><span>None mentioned in its guide. Deleted notes can come back for 30 days<sup><a href="#apple-13" aria-label="Apple Notes, source 13">13</a></sup></span></td>
+<td role="cell" class="o samsung" data-app="Samsung Notes"><span>None mentioned on its help page<sup><a href="#samsung-2" aria-label="Samsung Notes, source 2">2</a></sup></span></td>
+<td role="cell" class="o onenote" data-app="OneNote"><span>Yes<sup><a href="#onenote-13" aria-label="OneNote, source 13">13</a></sup></span></td>
+<td role="cell" class="o evernote" data-app="Evernote"><span>Yes, on computers<sup><a href="#evernote-15" aria-label="Evernote, source 15">15</a></sup></span></td>
+<td role="cell" class="o colornote" data-app="ColorNote"><span>Only by getting a note back from an older backup<sup><a href="#colornote-9" aria-label="ColorNote, source 9">9</a></sup></span></td>
+<td role="cell" class="o notion" data-app="Notion"><span>For 7 days on the free plan, 30 or 90 on paid ones<sup><a href="#notion-14" aria-label="Notion, source 14">14</a></sup></span></td>
+<td role="cell" class="o obsidian" data-app="Obsidian"><span>For 7 days, longer with its paid sync<sup><a href="#obsidian-14" aria-label="Obsidian, source 14">14</a><a href="#obsidian-6" aria-label="Obsidian, source 6">6</a></sup></span></td>
+<td role="cell" class="o simplenote" data-app="Simplenote"><span>Yes, in most of its apps<sup><a href="#simplenote-1" aria-label="Simplenote, source 1">1</a><a href="#simplenote-2" aria-label="Simplenote, source 2">2</a></sup></span></td>
+<td role="cell" class="o standard" data-app="Standard Notes"><span>This session only. A year or more with a paid plan<sup><a href="#standard-1" aria-label="Standard Notes, source 1">1</a></sup></span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">Notes as ordinary text files</th><td role="cell" class=j data-app="Just Notes"><span>Yes on Windows, by export on Android</span></td><td role="cell" class=p data-app="Pilcrow"><span>By export</span></td>
+<td role="cell" class="o keep" data-app="Google Keep"><span>One by one into Google Docs, or everything through Google’s export<sup><a href="#keep-14" aria-label="Google Keep, source 14">14</a><a href="#keep-11" aria-label="Google Keep, source 11">11</a></sup></span></td>
+<td role="cell" class="o apple" data-app="Apple Notes"><span>By export, one note at a time<sup><a href="#apple-14" aria-label="Apple Notes, source 14">14</a></sup></span></td>
+<td role="cell" class="o samsung" data-app="Samsung Notes"><span>By export, one note at a time<sup><a href="#samsung-2" aria-label="Samsung Notes, source 2">2</a></sup></span></td>
+<td role="cell" class="o onenote" data-app="OneNote"><span>No. By export as PDF, Word or web page<sup><a href="#onenote-14" aria-label="OneNote, source 14">14</a></sup></span></td>
+<td role="cell" class="o evernote" data-app="Evernote"><span>No. By export as web pages or in its own format<sup><a href="#evernote-16" aria-label="Evernote, source 16">16</a></sup></span></td>
+<td role="cell" class="o colornote" data-app="ColorNote"><span>No. Its notes can’t be read in other programs<sup><a href="#colornote-10" aria-label="ColorNote, source 10">10</a></sup></span></td>
+<td role="cell" class="o notion" data-app="Notion"><span>By export<sup><a href="#notion-15" aria-label="Notion, source 15">15</a></sup></span></td>
+<td role="cell" class="o obsidian" data-app="Obsidian"><span>Yes, that is what they are<sup><a href="#obsidian-7" aria-label="Obsidian, source 7">7</a></sup></span></td>
+<td role="cell" class="o simplenote" data-app="Simplenote"><span>By export, but not from the iPhone app or the Mac App Store one<sup><a href="#simplenote-2" aria-label="Simplenote, source 2">2</a></sup></span></td>
+<td role="cell" class="o standard" data-app="Standard Notes"><span>By export<sup><a href="#standard-1" aria-label="Standard Notes, source 1">1</a></sup></span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">A good reason to pick it</th><td role="cell" class=j data-app="Just Notes"><span>You want ordinary text files and nothing else</span></td><td role="cell" class=p data-app="Pilcrow"><span>You want encrypted notes that remind you of any line</span></td>
+<td role="cell" class="o keep" data-app="Google Keep"><span>You want to share a list and edit it together<sup><a href="#keep-15" aria-label="Google Keep, source 15">15</a></sup></span></td>
+<td role="cell" class="o apple" data-app="Apple Notes"><span>You have Apple devices and want to write together or scan papers<sup><a href="#apple-5" aria-label="Apple Notes, source 5">5</a><a href="#apple-15" aria-label="Apple Notes, source 15">15</a></sup></span></td>
+<td role="cell" class="o samsung" data-app="Samsung Notes"><span>You like to write and draw by hand, with a pen<sup><a href="#samsung-9" aria-label="Samsung Notes, source 9">9</a></sup></span></td>
+<td role="cell" class="o onenote" data-app="OneNote"><span>You write by hand, or several people write in one notebook<sup><a href="#onenote-13" aria-label="OneNote, source 13">13</a><a href="#onenote-15" aria-label="OneNote, source 15">15</a></sup></span></td>
+<td role="cell" class="o evernote" data-app="Evernote"><span>You want to save web pages and find text in pictures<sup><a href="#evernote-17" aria-label="Evernote, source 17">17</a><a href="#evernote-18" aria-label="Evernote, source 18">18</a></sup></span></td>
+<td role="cell" class="o colornote" data-app="ColorNote"><span>You want sticky notes on your phone’s home screen<sup><a href="#colornote-1" aria-label="ColorNote, source 1">1</a></sup></span></td>
+<td role="cell" class="o notion" data-app="Notion"><span>You want to write together or turn tables into charts<sup><a href="#notion-16" aria-label="Notion, source 16">16</a><a href="#notion-17" aria-label="Notion, source 17">17</a></sup></span></td>
+<td role="cell" class="o obsidian" data-app="Obsidian"><span>You want text files, links between notes and thousands of add-ons<sup><a href="#obsidian-15" aria-label="Obsidian, source 15">15</a></sup></span></td>
+<td role="cell" class="o simplenote" data-app="Simplenote"><span>You want plain text on every device for free, and to share notes<sup><a href="#simplenote-1" aria-label="Simplenote, source 1">1</a></sup></span></td>
+<td role="cell" class="o standard" data-app="Standard Notes"><span>You want encrypted notes on all your devices, checked from outside<sup><a href="#standard-1" aria-label="Standard Notes, source 1">1</a><a href="#standard-7" aria-label="Standard Notes, source 7">7</a></sup></span></td></tr>
 </tbody>
 </table>
     </div>
     <div class="sources">
       <h3>Sources, checked on 22 December 2026</h3>
-      <ol>
-<li id="source-1"><a href="https://simplenote.com/">Simplenote: home page</a></li>
-<li id="source-2"><a href="https://simplenote.com/help/">Simplenote: help page</a></li>
-<li id="source-3"><a href="https://simplenote.com/developers/">Simplenote: page for developers</a></li>
-<li id="source-4"><a href="https://forums.simplenote.com/forums/topic/customer-update-on-simplenote/">Simplenote: message from its staff, 5 September 2025</a></li>
-<li id="source-5"><a href="https://standardnotes.com/plans">Standard Notes: plans</a></li>
-<li id="source-6"><a href="https://standardnotes.com/download">Standard Notes: downloads</a></li>
-<li id="source-7"><a href="https://standardnotes.com/help/59/can-i-use-standard-notes-totally-offline">Standard Notes: using it offline</a></li>
-<li id="source-8"><a href="https://standardnotes.com/help/3/how-does-standard-notes-secure-my-notes">Standard Notes: how notes are encrypted</a></li>
-<li id="source-9"><a href="https://standardnotes.com/help/36/how-do-i-attach-encrypted-files-to-my-notes">Standard Notes: attaching files</a></li>
-<li id="source-10"><a href="https://standardnotes.com/compare/best-note-taking-app">Standard Notes: its own comparison page, on reminders</a></li>
-<li id="source-11"><a href="https://standardnotes.com/help/2/has-standard-notes-completed-a-third-party-security-audit">Standard Notes: outside checks</a></li>
-<li id="source-12"><a href="https://github.com/standardnotes/app">Standard Notes: source code</a></li>
-<li id="source-13"><a href="https://www.techradar.com/pro/security/proton-has-acquired-encrypted-note-taking-app-standard-notes">TechRadar on Proton and Standard Notes, 11 April 2024</a></li>
+      <ol class="o keep">
+<li id="keep-1"><a href="https://play.google.com/store/apps/details?id=com.google.android.keep&amp;hl=en_US&amp;gl=US">Google Play: Google Keep</a></li>
+<li id="keep-2"><a href="https://apps.apple.com/us/app/google-keep-notes-and-lists/id1029207872">App Store: Google Keep</a></li>
+<li id="keep-3"><a href="https://support.google.com/keep/answer/9050190?hl=en">Google Keep: what you need to use it</a></li>
+<li id="keep-4"><a href="https://keep.google.com/">Google Keep: sign-in page</a></li>
+<li id="keep-5"><a href="https://policies.google.com/privacy?hl=en-US">Google: privacy policy</a></li>
+<li id="keep-6"><a href="https://support.google.com/keep/answer/10183819?hl=en">Google Keep: moving on from the Chrome app, on use without the internet</a></li>
+<li id="keep-7"><a href="https://knowledge.workspace.google.com/admin/security/protect-your-organizations-data-with-cse">Google Workspace: which services can use a key that Google does not have</a></li>
+<li id="keep-8"><a href="https://cloud.google.com/security/compliance/services-in-scope">Google Cloud: services covered by outside checks</a></li>
+<li id="keep-9"><a href="https://policies.google.com/terms?hl=en-US">Google: terms of service</a></li>
+<li id="keep-10"><a href="https://support.google.com/keep/answer/2888246?hl=en&amp;co=GENIE.Platform%3DDesktop">Google Keep: create or edit a note</a></li>
+<li id="keep-11"><a href="https://support.google.com/keep/answer/10017039?hl=en">Google Keep: export your data</a></li>
+<li id="keep-12"><a href="https://support.google.com/tasks/answer/16540694?hl=en">Google Tasks: Keep reminders</a></li>
+<li id="keep-13"><a href="https://support.google.com/keep/answer/13820887?hl=en&amp;co=GENIE.Platform%3DDesktop">Google Keep: earlier versions</a></li>
+<li id="keep-14"><a href="https://support.google.com/keep/answer/6320648?hl=en">Google Keep: send a note to another app</a></li>
+<li id="keep-15"><a href="https://support.google.com/keep/answer/6101196?hl=en">Google Keep: share notes and lists</a></li>
+      </ol>
+      <ol class="o apple">
+<li id="apple-1"><a href="https://support.apple.com/guide/icloud/set-up-notes-mm8685520792/icloud">Apple: Notes with iCloud on all your devices</a></li>
+<li id="apple-2"><a href="https://support.apple.com/en-us/118582">Apple: apps that come with iPhone and iPad</a></li>
+<li id="apple-3"><a href="https://support.apple.com/en-us/108047">Apple: iCloud plans and prices</a></li>
+<li id="apple-4"><a href="https://support.apple.com/guide/notes/add-or-remove-notes-accounts-not85d6f7b58/mac">Apple: accounts in Notes on the Mac</a></li>
+<li id="apple-5"><a href="https://support.apple.com/guide/icloud/what-you-can-do-with-icloud-and-notes-mm2d069f7097/icloud">Apple: what iCloud does for Notes</a></li>
+<li id="apple-6"><a href="https://support.apple.com/en-us/102651">Apple: how iCloud data is protected</a></li>
+<li id="apple-7"><a href="https://support.apple.com/en-us/102537">Apple: locking notes</a></li>
+<li id="apple-8"><a href="https://support.apple.com/guide/certifications/apple-internet-services-security-apc34d2c0468b/web">Apple: certificates of its internet services</a></li>
+<li id="apple-9"><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple: license for its apps</a></li>
+<li id="apple-10"><a href="https://support.apple.com/guide/iphone/create-and-format-notes-iph1ac0b3a2/ios">Apple: writing and formatting notes</a></li>
+<li id="apple-11"><a href="https://support.apple.com/guide/iphone/add-photos-video-and-more-iph23f4d9aa9/ios">Apple: pictures and files in notes</a></li>
+<li id="apple-12"><a href="https://support.apple.com/guide/iphone/create-reminders-iph88463e18/ios">Apple: making reminders</a></li>
+<li id="apple-13"><a href="https://support.apple.com/guide/iphone/delete-and-recover-notes-iph904eee369/ios">Apple: deleting notes and getting them back</a></li>
+<li id="apple-14"><a href="https://support.apple.com/guide/notes/import-export-and-print-notes-not201900c07/mac">Apple: exporting notes</a></li>
+<li id="apple-15"><a href="https://support.apple.com/guide/iphone/get-started-with-notes-iph9e04f3be2/ios">Apple: getting started with Notes</a></li>
+      </ol>
+      <ol class="o samsung">
+<li id="samsung-1"><a href="https://www.samsung.com/ae/support/mobile-devices/tips-in-using-samsung-notes-on-your-samsung-device/">Samsung: tips for Samsung Notes</a></li>
+<li id="samsung-2"><a href="https://www.samsung.com/us/support/answer/ANS10001384/">Samsung: features and settings of Samsung Notes</a></li>
+<li id="samsung-3"><a href="https://apps.microsoft.com/detail/9nblggh43vhv?hl=en-US&amp;gl=US">Microsoft Store: Samsung Notes</a></li>
+<li id="samsung-4"><a href="https://www.samsung.com/us/support/answer/ANS10001469/">Samsung: Samsung Notes on a PC</a></li>
+<li id="samsung-5"><a href="https://www.samsung.com/us/apps/samsung-cloud/">Samsung: Samsung Cloud</a></li>
+<li id="samsung-6"><a href="https://www.samsung.com/us/support/answer/ANS10003637/">Samsung: Enhanced data protection</a></li>
+<li id="samsung-7"><a href="https://www.samsung.com/global/sustainability/popup/popup_doc/AYUqoM_KDEoAIx_C">Samsung: certificates of its phone division</a></li>
+<li id="samsung-8"><a href="https://us.community.samsung.com/t5/Global-Content/Notes-News-The-beginning-of-New-Notes/ba-p/3507625">Samsung on its community page: new Notes</a></li>
+<li id="samsung-9"><a href="https://play.google.com/store/apps/details?id=com.samsung.android.app.notes&amp;hl=en_US&amp;gl=US">Google Play: Samsung Notes</a></li>
+      </ol>
+      <ol class="o onenote">
+<li id="onenote-1"><a href="https://support.microsoft.com/en-us/onenote/frequently-asked-questions-about-onenote-in-office-2019-and-microsoft-365">Microsoft: questions about OneNote</a></li>
+<li id="onenote-2"><a href="https://support.microsoft.com/en-us/onenote/what-s-the-difference-between-the-onenote-versions">Microsoft: the versions of OneNote</a></li>
+<li id="onenote-3"><a href="https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products">Microsoft: plans and prices</a></li>
+<li id="onenote-4"><a href="https://play.google.com/store/apps/details?id=com.microsoft.office.onenote&amp;hl=en_US&amp;gl=US">Google Play: OneNote</a></li>
+<li id="onenote-5"><a href="https://support.microsoft.com/en-us/onenote/onenote-for-web-help-and-learning/unlock-password-protected-sections-in-onenote-for-the-web">Microsoft: sections with a password</a></li>
+<li id="onenote-6"><a href="https://support.microsoft.com/en-us/onedrive/how-onedrive-safeguards-your-data-in-the-cloud">Microsoft: how OneDrive protects files</a></li>
+<li id="onenote-7"><a href="https://learn.microsoft.com/en-us/compliance/regulatory/offering-soc-2">Microsoft: services covered by outside checks</a></li>
+<li id="onenote-8"><a href="https://www.microsoft.com/en-us/servicesagreement">Microsoft: services agreement</a></li>
+<li id="onenote-9"><a href="https://support.microsoft.com/en-us/onenote/onenote-help-and-learning/format-notes-in-onenote">Microsoft: formatting notes</a></li>
+<li id="onenote-10"><a href="https://learn.microsoft.com/en-us/previous-versions/troubleshoot/microsoft-365/microsoft-365-apps/onenote/temp-change-onenote-file-size-download">Microsoft: size of files in OneNote</a></li>
+<li id="onenote-11"><a href="https://support.microsoft.com/en-us/onenote/onenote-help-and-learning/create-outlook-tasks-in-onenote">Microsoft: Outlook tasks in OneNote</a></li>
+<li id="onenote-12"><a href="https://support.microsoft.com/en-us/onenote/flag-a-note-for-follow-up-in-onenote-for-windows">Microsoft: flagging a note</a></li>
+<li id="onenote-13"><a href="https://support.microsoft.com/en-us/excel/using-office-for-the-web-in-onedrive">Microsoft: OneNote in a browser</a></li>
+<li id="onenote-14"><a href="https://support.microsoft.com/en-us/onenote/onenote-platform-data-protection-recovery">Microsoft: backups and export of OneNote</a></li>
+<li id="onenote-15"><a href="https://support.microsoft.com/en-us/onenote/onenote-help-and-learning/take-handwritten-notes-in-onenote">Microsoft: writing by hand</a></li>
+      </ol>
+      <ol class="o evernote">
+<li id="evernote-1"><a href="https://evernote.com/download">Evernote: download page</a></li>
+<li id="evernote-2"><a href="https://help.evernote.com/hc/en-us/articles/46317642175763-Discontinuing-Evernote-Personal-Professional-Introducing-Starter-Advanced-FAQ">Evernote: Starter and Advanced plans</a></li>
+<li id="evernote-3"><a href="https://help.evernote.com/hc/en-us/articles/23565231682323-Understanding-Evernote-Free-and-Starter-plans-limits-note-and-notebook-limits-explained">Evernote: how many notes each plan allows</a></li>
+<li id="evernote-4"><a href="https://evernote.com/compare-plans">Evernote: comparing its plans</a></li>
+<li id="evernote-5"><a href="https://evernote.com/legal/terms-of-service">Evernote: terms of service</a></li>
+<li id="evernote-6"><a href="https://help.evernote.com/hc/en-us/articles/32039082181139-Understanding-Evernote-Free-plan-and-Starter-plan-limits-device-limit-explained">Evernote: how many devices each plan allows</a></li>
+<li id="evernote-7"><a href="https://evernote.com/security">Evernote: security</a></li>
+<li id="evernote-8"><a href="https://help.evernote.com/hc/en-us/articles/209005917-Access-notes-offline">Evernote: notes without the internet</a></li>
+<li id="evernote-9"><a href="https://help.evernote.com/hc/en-us/articles/209005547-Encrypt-text-in-a-note">Evernote: encrypting text in a note</a></li>
+<li id="evernote-10"><a href="https://help.evernote.com/hc/en-us/articles/360022954093-Note-editor-and-editing-toolbar-overview">Evernote: the note editor</a></li>
+<li id="evernote-11"><a href="https://evernote.com/blog/free-limit-changes-august-2024">Evernote: changes to the free plan</a></li>
+<li id="evernote-12"><a href="https://help.evernote.com/hc/en-us/articles/50783636826259-Understanding-Evernote-Free-and-Starter-plans-limits-monthly-upload-and-storage-limits-explained">Evernote: storage on each plan</a></li>
+<li id="evernote-13"><a href="https://help.evernote.com/hc/en-us/articles/208314338-Add-a-note-reminder">Evernote: reminders</a></li>
+<li id="evernote-14"><a href="https://help.evernote.com/hc/en-us/articles/1500003792141-Tasks-Overview">Evernote: tasks</a></li>
+<li id="evernote-15"><a href="https://help.evernote.com/hc/en-us/articles/208313858-Use-note-history-to-view-and-restore-older-versions-of-a-note">Evernote: earlier versions</a></li>
+<li id="evernote-16"><a href="https://help.evernote.com/hc/en-us/articles/209005557-Export-Notes-and-Notebooks-as-ENEX-or-HTML">Evernote: exporting notes</a></li>
+<li id="evernote-17"><a href="https://evernote.com/features/webclipper">Evernote: saving web pages</a></li>
+<li id="evernote-18"><a href="https://play.google.com/store/apps/details?id=com.evernote&amp;hl=en_US&amp;gl=US">Google Play: Evernote</a></li>
+      </ol>
+      <ol class="o colornote">
+<li id="colornote-1"><a href="https://play.google.com/store/apps/details?id=com.socialnmobile.dictapps.notepad.color.note&amp;hl=en_US&amp;gl=US">Google Play: ColorNote</a></li>
+<li id="colornote-2"><a href="https://www.colornote.com/faq-question/are-there-colornote-versions-for-other-os-besides-android/">ColorNote: versions for other systems</a></li>
+<li id="colornote-3"><a href="https://www.colornote.com/faq-question/how-can-i-sign-up-for-colornotes-online-backup-service/">ColorNote: signing up for online backup</a></li>
+<li id="colornote-4"><a href="https://www.colornote.com/faq-question/what-is-colornotes-online-backup-service-online-sync/">ColorNote: what online backup is</a></li>
+<li id="colornote-5"><a href="https://www.colornote.com/privacy-policy/">ColorNote: privacy policy</a></li>
+<li id="colornote-6"><a href="https://www.colornote.com/faq-question/i-forgot-my-master-password-can-i-open-locked-notes/">ColorNote: forgotten master password</a></li>
+<li id="colornote-7"><a href="https://www.colornote.com/terms-of-service/">ColorNote: terms of service</a></li>
+<li id="colornote-8"><a href="https://www.colornote.com/feature-overview/">ColorNote: feature overview</a></li>
+<li id="colornote-9"><a href="https://www.colornote.com/faq-question/can-i-restore-only-one-note-in-the-backup-file-rather-than-whole-backup-file/">ColorNote: restoring one note from a backup</a></li>
+<li id="colornote-10"><a href="https://www.colornote.com/faq-question/can-i-read-a-colornote-note-in-other-word-processing-programs/">ColorNote: reading notes in other programs</a></li>
+      </ol>
+      <ol class="o notion">
+<li id="notion-1"><a href="https://www.notion.com/pricing">Notion: pricing</a></li>
+<li id="notion-2"><a href="https://developers.notion.com/reference/workspace-block-limits">Notion: limits of the free plan</a></li>
+<li id="notion-3"><a href="https://www.notion.com/help/system-requirements-for-notion">Notion: what your device needs</a></li>
+<li id="notion-4"><a href="https://www.notion.com/help/log-in-and-out">Notion: signing in</a></li>
+<li id="notion-5"><a href="https://www.notion.com/help/notion-for-mobile">Notion: on the phone</a></li>
+<li id="notion-6"><a href="https://www.notion.com/help/data-residency">Notion: where data is stored</a></li>
+<li id="notion-7"><a href="https://www.notion.com/help/use-pages-offline">Notion: pages without the internet</a></li>
+<li id="notion-8"><a href="https://www.notion.com/security">Notion: security</a></li>
+<li id="notion-9"><a href="https://www.notion.com/help/data-access-consent">Notion: when its staff can see your data</a></li>
+<li id="notion-10"><a href="https://notion.notion.site/Personal-Use-Terms-of-Service-00e4e5d0f2b9411cbee6493f15779500">Notion: terms for personal use</a></li>
+<li id="notion-11"><a href="https://www.notion.com/help/writing-and-editing-basics">Notion: writing and editing</a></li>
+<li id="notion-12"><a href="https://www.notion.com/help/images-files-and-media">Notion: pictures and files</a></li>
+<li id="notion-13"><a href="https://www.notion.com/help/reminders">Notion: reminders</a></li>
+<li id="notion-14"><a href="https://www.notion.com/help/duplicate-delete-and-restore-content">Notion: earlier versions</a></li>
+<li id="notion-15"><a href="https://www.notion.com/help/export-your-content">Notion: exporting</a></li>
+<li id="notion-16"><a href="https://www.notion.com/help/collaborate-within-a-workspace">Notion: writing together</a></li>
+<li id="notion-17"><a href="https://www.notion.com/help/charts">Notion: charts</a></li>
+      </ol>
+      <ol class="o obsidian">
+<li id="obsidian-1"><a href="https://obsidian.md/license">Obsidian: license</a></li>
+<li id="obsidian-2"><a href="https://obsidian.md/pricing">Obsidian: pricing</a></li>
+<li id="obsidian-3"><a href="https://obsidian.md/sync">Obsidian: sync</a></li>
+<li id="obsidian-4"><a href="https://obsidian.md/download">Obsidian: download page</a></li>
+<li id="obsidian-5"><a href="https://obsidian.md/help/sync-notes">Obsidian: notes on several devices</a></li>
+<li id="obsidian-6"><a href="https://obsidian.md/help/sync/plans">Obsidian: sync plans</a></li>
+<li id="obsidian-7"><a href="https://obsidian.md/help/data-storage">Obsidian: how notes are stored</a></li>
+<li id="obsidian-8"><a href="https://obsidian.md/help/sync/security">Obsidian: how sync is protected</a></li>
+<li id="obsidian-9"><a href="https://obsidian.md/security">Obsidian: security and outside checks</a></li>
+<li id="obsidian-10"><a href="https://github.com/obsidianmd/obsidian-releases">Obsidian on GitHub</a></li>
+<li id="obsidian-11"><a href="https://obsidian.md/help/syntax">Obsidian: formatting</a></li>
+<li id="obsidian-12"><a href="https://obsidian.md/help/file-formats">Obsidian: kinds of files</a></li>
+<li id="obsidian-13"><a href="https://community.obsidian.md/plugins/obsidian-reminder-plugin">Obsidian: the add-on Reminder, made by a volunteer</a></li>
+<li id="obsidian-14"><a href="https://obsidian.md/help/plugins/file-recovery">Obsidian: getting notes back</a></li>
+<li id="obsidian-15"><a href="https://obsidian.md/">Obsidian: home page</a></li>
+      </ol>
+      <ol class="o simplenote">
+<li id="simplenote-1"><a href="https://simplenote.com/">Simplenote: home page</a></li>
+<li id="simplenote-2"><a href="https://simplenote.com/help/">Simplenote: help page</a></li>
+<li id="simplenote-3"><a href="https://simplenote.com/developers/">Simplenote: page for developers</a></li>
+<li id="simplenote-4"><a href="https://forums.simplenote.com/forums/topic/customer-update-on-simplenote/">Simplenote: message from its staff, 5 September 2025</a></li>
+      </ol>
+      <ol class="o standard">
+<li id="standard-1"><a href="https://standardnotes.com/plans">Standard Notes: plans</a></li>
+<li id="standard-2"><a href="https://standardnotes.com/download">Standard Notes: downloads</a></li>
+<li id="standard-3"><a href="https://standardnotes.com/help/59/can-i-use-standard-notes-totally-offline">Standard Notes: using it offline</a></li>
+<li id="standard-4"><a href="https://standardnotes.com/help/3/how-does-standard-notes-secure-my-notes">Standard Notes: how notes are encrypted</a></li>
+<li id="standard-5"><a href="https://standardnotes.com/help/36/how-do-i-attach-encrypted-files-to-my-notes">Standard Notes: attaching files</a></li>
+<li id="standard-6"><a href="https://standardnotes.com/compare/best-note-taking-app">Standard Notes: its own comparison page, on reminders</a></li>
+<li id="standard-7"><a href="https://standardnotes.com/help/2/has-standard-notes-completed-a-third-party-security-audit">Standard Notes: outside checks</a></li>
+<li id="standard-8"><a href="https://github.com/standardnotes/app">Standard Notes: source code</a></li>
+<li id="standard-9"><a href="https://www.techradar.com/pro/security/proton-has-acquired-encrypted-note-taking-app-standard-notes">TechRadar on Proton and Standard Notes, 11 April 2024</a></li>
       </ol>
     </div>
   </div>
