@@ -37,7 +37,7 @@ If only one of the two apps can be downloaded, change only its half.
 
 ## When something in the apps changes
 
-The site only says what was true in the code on 22 December 2026 (Just Notes 0.1.0, Pilcrow 0.3.0). Change the text when one of these changes:
+The site only says what was true in the code on 22 December 2026 (Just Notes 0.1.0, Pilcrow 0.3.0), and the downloads as of 30 December 2026 (Just Notes 0.1.1, Pilcrow 0.4.1). Change the text when one of these changes:
 
 - Pilcrow can sync between devices: home page (comparison and questions), Pilcrow page ("What it does not do"), Pilcrow privacy policy.
 - An app starts to send or collect anything, asks for a new permission, or gets accounts: privacy policy first, with a new date, then the rest.
