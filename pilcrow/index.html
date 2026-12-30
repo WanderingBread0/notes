@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pilcrow: encrypted notes for Android and Windows</title>
+<title>Pilcrow: encrypted notes for Windows, Linux and Android</title>
 <meta name="description" content="A notes app that encrypts what you write. Checklists, reminders, logins and attached files, with a clear list of what is protected and what is not.">
 <link rel="canonical" href="https://wanderingbread0.github.io/notes/pilcrow/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Just Notes and Pilcrow">
-<meta property="og:title" content="Pilcrow: encrypted notes for Android and Windows">
+<meta property="og:title" content="Pilcrow: encrypted notes for Windows, Linux and Android">
 <meta property="og:description" content="A notes app that encrypts what you write. Checklists, reminders, logins and attached files, with a clear list of what is protected and what is not.">
 <meta property="og:url" content="https://wanderingbread0.github.io/notes/pilcrow/">
 <meta property="og:image" content="https://wanderingbread0.github.io/notes/assets/og.png">
@@ -42,9 +42,9 @@
     <div class="text">
       <p class="mark"><svg viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" rx="200" fill="#1e293b"/><rect x="6" y="6" width="1012" height="1012" rx="194" fill="none" stroke="#4a5b78" stroke-width="12"/><path fill="#f8fafc" d="M276 172h388l120 120v524a36 36 0 0 1-36 36H276a36 36 0 0 1-36-36V208a36 36 0 0 1 36-36z"/><path fill="#cbd5e1" d="M664 172v96a24 24 0 0 0 24 24h96z"/><g fill="#1e293b"><rect x="320" y="356" width="250" height="52" rx="26"/><rect x="320" y="482" width="384" height="38" rx="19"/><rect x="320" y="574" width="220" height="38" rx="19"/><rect x="320" y="666" width="190" height="38" rx="19"/></g><path fill="none" stroke="#5eead4" stroke-width="28" d="M618 690v-68a48 48 0 0 1 96 0v68"/><rect x="582" y="672" width="168" height="124" rx="24" fill="#1e293b"/><g fill="#f8fafc"><circle cx="666" cy="722" r="15"/><rect x="659" y="722" width="14" height="42" rx="7"/></g></svg>Pilcrow</p>
       <h1><span class="skipcap">Pilcrow: </span>Notes behind a password.</h1>
-      <p class="what">A notes app for Android and Windows that encrypts what you write. That means it is stored scrambled, and it takes your password to make it readable again.</p>
-      <!-- CHANGE WHEN PILCROW CAN BE DOWNLOADED: replace this sentence and add the links. -->
-      <p class="status">Pilcrow is still being tested, so you can’t download it yet.</p>
+      <p class="what">A notes app for Windows, Linux and Android that encrypts what you write. That means it is stored scrambled, and it takes your password to make it readable again.</p>
+      <!-- CHANGE WITH EVERY RELEASE: the version, here and under "Try it". -->
+      <p class="status">There is a free test version for <a href="#download">Windows and Linux</a>. The Android app can’t be downloaded yet.</p>
       <p class="soft para"><span aria-hidden="true">¶</span> A pilcrow is the paragraph sign.</p>
     </div>
     <div class="phone"><img src="../assets/shots/pilcrow-phone-note.webp" width="720" height="1558" alt="A note in Pilcrow on a phone: Doctor’s visit, with headings, a checklist and bullet points" decoding="async"></div>
@@ -54,6 +54,20 @@
 <section class="block" aria-label="What it is good for">
   <div class="in">
     <p class="uses">The journal. Logins. What the doctor said. <span class="n">Where the papers are. Kitchen measurements, with a checklist.</span> The letter you never sent.</p>
+  </div>
+</section>
+
+<section class="block same" id="download" aria-labelledby="try">
+  <div class="in cols">
+    <h2 id="try">Try it</h2>
+    <div class="prose">
+      <p>This is a test version, 0.4.1. It is free, and it can still have mistakes. Make a backup in Pilcrow now and then, and don’t let it hold the only copy of something important.</p>
+      <ul>
+        <li><strong><a href="https://github.com/WanderingBread0/notes/releases/download/pilcrow-v0.4.1/Pilcrow-0.4.1-Setup-Windows.exe">Pilcrow for Windows</a>.</strong> Run the file you downloaded. Windows will probably say that it doesn’t know the publisher, because the file isn’t signed. “More info”, then “Run anyway” continues.</li>
+        <li><strong><a href="https://github.com/WanderingBread0/notes/releases/download/pilcrow-v0.4.1/Pilcrow-0.4.1-Linux-x86_64.AppImage">Pilcrow for Linux</a>,</strong> an AppImage for 64-bit PCs (x86-64). Allow the file to run as a program (in its properties, or with <code>chmod +x</code>), then open it. Reminders only appear while Pilcrow is running, and there is no PIN unlock yet.</li>
+      </ul>
+      <p>What is new, a version for Windows without an installer, and checksums are on the <a href="https://github.com/WanderingBread0/notes/releases">download page on GitHub</a>. Pilcrow doesn’t look for new versions by itself.</p>
+    </div>
   </div>
 </section>
 
@@ -67,7 +81,7 @@
       <div><dt>Files</dt><dd>Attach a scan or a photo, up to 50 MB each. The copy in Pilcrow is encrypted.</dd></div>
       <div><dt>Logins</dt><dd>A form for site, user name, password and address, and a generator for new passwords.</dd></div>
       <div><dt>A way back</dt><dd>Up to 20 earlier versions of a note, for up to 90 days. Logins have no earlier versions. Deleted notes stay in the trash for 30 days.</dd></div>
-      <div><dt>It locks itself</dt><dd>On a computer, after 5 minutes without typing or using the mouse. On a phone, when you come back to it after 5 minutes or more. You can choose another time. You can add a PIN, a code from an authenticator app and, on Android, your fingerprint.</dd></div>
+      <div><dt>It locks itself</dt><dd>On a computer, after 5 minutes without typing or using the mouse. On a phone, when you come back to it after 5 minutes or more. You can choose another time. You can add a code from an authenticator app, a PIN (not on Linux) and, on Android, your fingerprint.</dd></div>
       <div><dt>Moving in and out</dt><dd>Import text files, Markdown and decrypted Standard Notes backups. Export your notes as Markdown, without attached files, the trash and notes that have a lock of their own.</dd></div>
     </dl>
   </div>
@@ -140,7 +154,7 @@
       <p>The key stays in memory while Pilcrow is unlocked and is dropped when it locks. On a phone, the time you chose is only checked when you open Pilcrow again, so the key stays in memory until then. The setting “Immediately” drops it when you leave the app.</p>
       <p>If you turn on the PIN or the fingerprint, a protected copy of the key is also kept in the device’s secure storage. That is handy, but a PIN is much weaker than a good password. The code from an authenticator app guards only the lock screen. It is not part of the encryption: someone who has your files and your password doesn’t need it.</p>
       <p>There is no account and no Pilcrow server. Writing, searching, reminders and backups work without the internet.</p>
-      <p>On Windows, the encrypted files are in your Documents folder. On Android they are in the app’s own storage, and Android’s cloud backup is switched off for them. When you change phones, make a backup in Pilcrow and restore it on the new one. If the phone is lost or breaks and you have no backup somewhere else, your notes are gone.</p>
+      <p>On Windows and Linux, the encrypted files are in your Documents folder. On Android they are in the app’s own storage, and Android’s cloud backup is switched off for them. When you change phones, make a backup in Pilcrow and restore it on the new one. If the phone is lost or breaks and you have no backup somewhere else, your notes are gone.</p>
     </div>
   </div>
 </section>

@@ -26,7 +26,9 @@ Plain HTML and CSS. There is no build step: what is in this folder is what peopl
 
 Search all files for `CHANGE WHEN`. The places are:
 
-1. `index.html`, near the top: replace "Both apps are still being tested" with the links.
+Pilcrow for Windows and Linux has been there since 29 December 2026 (a release of this repository, tag `pilcrow-v0.4.1`). With a new version, change the number and the two links in `pilcrow/index.html`, "Try it".
+
+1. `index.html`, near the top.
 2. `index.html`, questions: "When can I download them?" and "What will they cost?"
 3. `index.html`, comparison: the rows "Can you get it today?" and "Price".
 4. `just-notes/index.html` and `pilcrow/index.html`, near the top.
