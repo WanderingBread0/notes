@@ -32,7 +32,7 @@
   <nav aria-label="Main">
     <a href="../just-notes/" aria-current="page">Just Notes</a>
     <a href="../pilcrow/">Pilcrow</a>
-    <a href="../#compare">Comparison</a>
+    <a href="../compare/">Comparison</a>
     <a href="../#questions">Questions</a>
   </nav>
 </header>
@@ -43,8 +43,8 @@
       <p class="mark"><svg viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" rx="200" fill="#1f1c16"/><path fill="#fff" d="M276 172h388l120 120v524a36 36 0 0 1-36 36H276a36 36 0 0 1-36-36V208a36 36 0 0 1 36-36z"/><path fill="#f1dfae" d="M664 172v96a24 24 0 0 0 24 24h96z"/><g fill="#2b2100"><rect x="320" y="356" width="250" height="52" rx="26"/><rect x="320" y="482" width="384" height="38" rx="19"/><rect x="320" y="574" width="330" height="38" rx="19"/><rect x="320" y="666" width="190" height="38" rx="19"/></g><rect x="546" y="620" width="30" height="130" rx="15" fill="#e08a00"/></svg>Just Notes</p>
       <h1><span class="skipcap">Just Notes: </span>Open it, type, done.</h1>
       <p class="what">A notes app for Android and Windows with nothing in the way. Every note is an ordinary text file, and it is saved while you type.</p>
-      <!-- CHANGE WHEN JUST NOTES CAN BE DOWNLOADED: replace this sentence and add the links. -->
-      <p class="status">Just Notes is still being tested, so you can’t download it yet.</p>
+      <!-- CHANGE WITH EVERY NEW VERSION: the section “Try it” below. -->
+      <p class="status">You can try it now: a free test version for Windows and Android. <a href="#download">Download it</a>.</p>
     </div>
     <div class="phone"><picture><source srcset="../assets/shots/justnotes-phone-note-dark.webp" media="(prefers-color-scheme: dark)"><img src="../assets/shots/justnotes-phone-note.webp" width="720" height="1558" alt="A note in Just Notes on a phone: a title and plain text, with undo, redo, share and delete above it" decoding="async"></picture></div>
   </div>
@@ -53,6 +53,20 @@
 <section class="block" aria-label="What it is good for">
   <div class="in">
     <p class="uses">The market list. What to pack. The Wi-Fi at the cabin. <span class="n">Books people told you about. The measurements of the shed.</span> A recipe that never fails.</p>
+  </div>
+</section>
+
+<section class="block same" id="download" aria-labelledby="try">
+  <div class="in cols">
+    <h2 id="try">Try it</h2>
+    <div class="prose">
+      <p>This is a test version, 0.1.1. It is free, and it can still have mistakes, so keep a copy of anything important.</p>
+      <ul>
+        <li><strong><a href="https://github.com/WanderingBread0/notes/releases/download/justnotes-v0.1.1/JustNotes-0.1.1-Windows-Setup.exe">Just Notes for Windows</a>.</strong> Run the file you downloaded. Windows will probably say that it doesn’t know the publisher, because the file isn’t signed. “More info”, then “Run anyway” continues.</li>
+        <li><strong><a href="https://github.com/WanderingBread0/notes/releases/download/justnotes-v0.1.1/JustNotes-0.1.1-Android.apk">Just Notes for Android</a>.</strong> Open the file you downloaded. Android asks once whether your browser may install apps, because this one doesn’t come from the Play Store. Removing the app removes the notes in it, so export them first.</li>
+      </ul>
+      <p>A version for Windows without an installer and checksums are on the <a href="https://github.com/WanderingBread0/notes/releases">download page on GitHub</a>. Just Notes doesn’t look for new versions by itself.</p>
+    </div>
   </div>
 </section>
 
@@ -120,6 +134,8 @@
     <ul>
       <li><a href="../just-notes/">Just Notes</a></li>
       <li><a href="../pilcrow/">Pilcrow</a></li>
+      <li><a href="../compare/">Comparison</a></li>
+      <li><a href="../technical/">Technical page</a></li>
     </ul>
     <ul>
       <li><a href="../just-notes/privacy/">Just Notes privacy policy</a></li>

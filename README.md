@@ -8,7 +8,9 @@ Plain HTML and CSS. There is no build step: what is in this folder is what peopl
 
 | File | What it is |
 |---|---|
-| `index.html` | The home page: both apps, the comparison, the questions |
+| `index.html` | The home page: both apps, reminders, the questions |
+| `compare/index.html` | The comparison: all apps with five questions, and one line about each |
+| `technical/index.html` | The details: the big table with its sources, encryption, sync, files |
 | `just-notes/index.html` | The page about Just Notes |
 | `pilcrow/index.html` | The page about Pilcrow |
 | `just-notes/privacy/index.html` | Privacy policy. This address is built into the app and is needed for Google Play, so don't move it |
@@ -26,34 +28,34 @@ Plain HTML and CSS. There is no build step: what is in this folder is what peopl
 
 Search all files for `CHANGE WHEN`. The places are:
 
-1. `index.html`, near the top: replace "Both apps are still being tested" with the links.
+Pilcrow for Windows and Linux has been there since 29 December 2026 (a release of this repository, now tag `pilcrow-v0.5.0`). With a new version, change the number and the two links in `pilcrow/index.html`, "Try it".
+
+1. `index.html`, near the top.
 2. `index.html`, questions: "When can I download them?" and "What will they cost?"
-3. `index.html`, comparison: the rows "Can you get it today?" and "Price".
+3. `technical/index.html`: the rows "Can you get it today?" and "Price". `compare/index.html`: "Where ours fall short".
 4. `just-notes/index.html` and `pilcrow/index.html`, near the top.
 
 If only one of the two apps can be downloaded, change only its half.
 
 ## When something in the apps changes
 
-The site only says what was true in the code on 22 December 2026 (Just Notes 0.1.0, Pilcrow 0.3.0). Change the text when one of these changes:
+The site only says what was true in the code on 22 December 2026 (Just Notes 0.1.0, Pilcrow 0.3.0), and the downloads and sync as of 31 December 2026 (Just Notes 0.1.1, Pilcrow 0.5.0). Change the text when one of these changes:
 
-- Pilcrow can sync between devices: home page (comparison and questions), Pilcrow page ("What it does not do"), Pilcrow privacy policy.
+- Sync in Pilcrow changes (by itself, attached files, an Android version to download): `compare/`, `technical/`, home page (questions), Pilcrow page ("The same notes on two devices", "What it does not do"), Pilcrow privacy policy.
 - An app starts to send or collect anything, asks for a new permission, or gets accounts: privacy policy first, with a new date, then the rest.
-- Pilcrow gets an outside security check, or the source code becomes public: home page (comparison), Pilcrow page ("Nobody outside has checked it").
+- Pilcrow gets an outside security check, or the source code becomes public: `compare/` and `technical/`, Pilcrow page ("Nobody outside has checked it").
 - Windows Hello is tried and unlocks Pilcrow: Pilcrow page ("It locks itself") says fingerprint only for Android.
-- More goes into a backup, or an export takes files or the trash along: Pilcrow page ("If you forget your password", "Moving in and out", "Not everything is in a backup").
+- More goes into a backup, or an export takes files or the trash along: Pilcrow page ("If you forget your password", "In and out", "Not everything is in a backup").
 - Copied passwords are cleared reliably, or notes pinned to the home screen hide their title: Pilcrow page ("Not encrypted"), Pilcrow privacy policy.
-- Pilcrow locks itself on a phone while it is in the background: Pilcrow page ("It locks itself", "How it works underneath").
-- The copy on someone's own server can be opened on another device: Pilcrow privacy policy ("Your own server", "Your own network").
-- An iPhone, Mac or web version comes out: home page (comparison), both app pages.
-
-- Pilcrow gets charts, tables or links between notes: Pilcrow page ("Everything it can do", "What it does not do").
+- Pilcrow locks itself on a phone while it is in the background: Pilcrow page ("Locking it") and `technical/` ("In memory").
+- An iPhone, Mac or web version comes out: `compare/` and `technical/`, both app pages.
+- Pilcrow gets tables or links between notes: Pilcrow page ("Everything it can do", "What it does not do").
 
 ## The comparison
 
-It has two parts: an overview of all apps with five questions, and a table that shows Just Notes, Pilcrow and the app the visitor chooses. The choice works without JavaScript: every app has a radio button, and `assets/site.css` hides the columns of the others. To add an app, add its button, its column (class `o` and a short name), its list of sources, its row in the overview, and its short name in `site.css`.
+`compare/` has the overview of all apps with five questions. `technical/` has a table that shows Just Notes, Pilcrow and the app the visitor chooses. The choice works without JavaScript: every app has a radio button, and `assets/site.css` hides the columns of the others. To add an app, add its button, its column (class `o` and a short name), its list of sources, its row in the overview, and its short name in `site.css`.
 
-The facts about the other apps were checked on 22 December 2026. When you check them again, change that date in `index.html` (twice in the comparison) and in `pilcrow/index.html` (once). Prices and free plans change most often.
+The facts about the other apps were checked on 22 December 2026. When you check them again, change that date in `technical/index.html` (twice) and in `pilcrow/index.html` (once). Prices and free plans change most often.
 
 ## New screenshots
 

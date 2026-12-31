@@ -286,6 +286,7 @@ table { border-collapse: collapse; width: 100%; font-family: var(--sans); font-s
   .glance .h b { padding-inline: 0; border-color: transparent; }
 }
 
+.vs td.p a { color: #5eead4; } /* the column is dark in both color schemes */
 .sources { margin-top: 2rem; font-family: var(--sans); font-size: .82em; font-variant-numeric: lining-nums; }
 .sources ol { columns: 20rem; column-gap: 2.5rem; padding-left: 1.8em; margin-top: .5rem; }
 .sources li { break-inside: avoid; margin-bottom: .3rem; padding-left: .2em; }
@@ -379,3 +380,7 @@ details p { padding: 0 0 1.2rem 1.6rem; max-width: 40rem; }
 .two > div, .list > div, .cols > *, .vs td, .vs tbody th { min-width: 0; overflow-wrap: anywhere; }
 
 @media print { .phone, .window, .top nav { display: none; } .slate { background: none; color: #000; --fg: #000; --soft: #333; } }
+
+.versus h1 { font-size: clamp(2.3rem, 1.5rem + 3.4vw, 4.2rem); letter-spacing: -.012em; }
+.note { margin-top: 1.4rem; max-width: 44rem; }
+.versus + .versus { padding-top: 0; }

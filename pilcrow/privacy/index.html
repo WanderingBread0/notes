@@ -32,14 +32,14 @@
   <nav aria-label="Main">
     <a href="../../just-notes/">Just Notes</a>
     <a href="../../pilcrow/">Pilcrow</a>
-    <a href="../../#compare">Comparison</a>
+    <a href="../../compare/">Comparison</a>
     <a href="../../#questions">Questions</a>
   </nav>
 </header>
 <main id="main">
 <article class="policy in"><div class="prose">
 <h1>Pilcrow: privacy policy</h1>
-<p class="soft">For the Android and the Windows app. 26&nbsp;December&nbsp;2026</p>
+<p class="soft">For the Android, the Windows and the Linux app. 31&nbsp;December&nbsp;2026</p>
 <p class="short">Pilcrow collects nothing. There is no account and no Pilcrow server. Your notes are encrypted on your device, and the maker can’t read them.</p>
 
 <h2>What is collected</h2>
@@ -60,12 +60,13 @@
 <li><strong>Files you open in another app.</strong> That app gets a readable copy. Copies of files you attach, import, open or share can also stay in the device’s temporary storage until the system clears it.</li>
 <li><strong>Copying.</strong> What you copy, such as a password, is on the clipboard, where other programs may read it. Pilcrow tries to clear a copied password after 45 seconds. On Android that only works while Pilcrow is on the screen, and Windows can keep it in its clipboard history.</li>
 <li><strong>Home screen.</strong> If you pin a note to the Android home screen, its title can be read there without unlocking Pilcrow.</li>
-<li><strong>Your own server.</strong> You can enter the address of a WebDAV server, a kind of online storage. Pilcrow then copies encrypted notes and reminders there, and automatic backups if they are switched on. Whoever runs the server sees your internet address and the names, number, size and dates of the files, but can’t read what is in them. The files of your notes have random names. The copied notes are not a backup: at the moment, another device can’t open them. For that, make an encrypted backup.</li>
-<li><strong>Your own network.</strong> If you start a connection to another device with Pilcrow, encrypted files go directly to that device. Others on the network can see that the two are connected. This does not keep the notes on two devices the same yet.</li>
+<li><strong>Your own server.</strong> You can enter the address of a WebDAV server, a kind of online storage. Pilcrow then copies encrypted notes and reminders there, and automatic backups if they are switched on. Whoever runs the server sees your internet address and the names, number, size and dates of the files, but can’t read what is in them. The files of your notes have random names. One more file, <code>pilcrow-key.json</code>, holds what your other devices need to check your password: random data and a test value, not the password itself. Whoever has the files can use it to try out passwords, as often as they like, so use a long password that you use nowhere else. The copied notes are not a backup, because a note you delete for good is removed there too.</li>
+<li><strong>Your own network.</strong> If you start a connection to another device with Pilcrow, encrypted files go directly to that device. The other device needs the code that yours shows, and your password to join your notes. Others on the network can see that the two are connected and how much they send, but not what.</li>
+<li><strong>A device that joins.</strong> It uses the same password from then on and can open all notes that are synced. If you change the password, copies of older files, for example in a backup of the server, still open with the old one.</li>
 <li><strong>Dictation.</strong> If you tap “Dictate”, your device’s speech service turns your voice into text. On many Android phones that is Google’s service, which may send the sound to its servers. Pilcrow gets only the text and keeps no recording.</li>
 <li><strong>Links.</strong> A link you tap opens in your browser.</li>
 </ul>
-<p>Android’s cloud backup is switched off for Pilcrow. On Windows, the encrypted files are in your Documents folder, so a program that backs up that folder, such as OneDrive, copies them too.</p>
+<p>Android’s cloud backup is switched off for Pilcrow. On Windows and Linux, the encrypted files are in your Documents folder, so a program that backs up that folder, such as OneDrive, copies them too.</p>
 
 <h2>What the Android app asks for</h2>
 <dl class="perm">
@@ -80,7 +81,7 @@
 
 <h2>Deleting</h2>
 <p>Deleted notes stay in the trash for 30 days, or until you empty it. If you uninstall the Android app, everything it stored is deleted. Backups, exports and copies on your own server stay where you put them.</p>
-<p>On Windows, the encrypted files stay in the folder <code>Documents\pilcrow</code> until you delete them. The app’s settings and, if you used a PIN or fingerprint, the protected copy of the key can stay behind too. Switch the PIN and fingerprint off before you uninstall, and that copy is deleted.</p>
+<p>On Windows and Linux, the encrypted files stay in the folder <code>pilcrow</code> in your Documents until you delete them. The app’s settings and, if you used a PIN or fingerprint, the protected copy of the key can stay behind too. Switch the PIN and fingerprint off before you uninstall, and that copy is deleted.</p>
 
 <h2>If you forget your password</h2>
 <p>The maker can’t reset it and can’t recover your notes. <a href="../#forgotten">What you can do</a></p>
@@ -105,6 +106,8 @@
     <ul>
       <li><a href="../../just-notes/">Just Notes</a></li>
       <li><a href="../../pilcrow/">Pilcrow</a></li>
+      <li><a href="../../compare/">Comparison</a></li>
+      <li><a href="../../technical/">Technical page</a></li>
     </ul>
     <ul>
       <li><a href="../../just-notes/privacy/">Just Notes privacy policy</a></li>
