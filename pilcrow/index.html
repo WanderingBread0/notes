@@ -61,10 +61,10 @@
   <div class="in cols">
     <h2 id="try">Try it</h2>
     <div class="prose">
-      <p>This is a test version, 0.4.1. It is free, and it can still have mistakes. Make a backup in Pilcrow now and then, and don’t let it hold the only copy of something important.</p>
+      <p>This is a test version, 0.5.0. It is free, and it can still have mistakes. Make a backup in Pilcrow now and then, and don’t let it hold the only copy of something important.</p>
       <ul>
-        <li><strong><a href="https://github.com/WanderingBread0/notes/releases/download/pilcrow-v0.4.1/Pilcrow-0.4.1-Setup-Windows.exe">Pilcrow for Windows</a>.</strong> Run the file you downloaded. Windows will probably say that it doesn’t know the publisher, because the file isn’t signed. “More info”, then “Run anyway” continues.</li>
-        <li><strong><a href="https://github.com/WanderingBread0/notes/releases/download/pilcrow-v0.4.1/Pilcrow-0.4.1-Linux-x86_64.AppImage">Pilcrow for Linux</a>,</strong> an AppImage for 64-bit PCs (x86-64). Allow the file to run as a program (in its properties, or with <code>chmod +x</code>), then open it. Reminders only appear while Pilcrow is running, and there is no PIN unlock yet.</li>
+        <li><strong><a href="https://github.com/WanderingBread0/notes/releases/download/pilcrow-v0.5.0/Pilcrow-0.5.0-Setup-Windows.exe">Pilcrow for Windows</a>.</strong> Run the file you downloaded. Windows will probably say that it doesn’t know the publisher, because the file isn’t signed. “More info”, then “Run anyway” continues.</li>
+        <li><strong><a href="https://github.com/WanderingBread0/notes/releases/download/pilcrow-v0.5.0/Pilcrow-0.5.0-Linux-x86_64.AppImage">Pilcrow for Linux</a>,</strong> an AppImage for 64-bit PCs (x86-64). Allow the file to run as a program (in its properties, or with <code>chmod +x</code>), then open it. Reminders only appear while Pilcrow is running, and there is no PIN unlock yet.</li>
       </ul>
       <p>What is new, a version for Windows without an installer, and checksums are on the <a href="https://github.com/WanderingBread0/notes/releases">download page on GitHub</a>. Pilcrow doesn’t look for new versions by itself.</p>
     </div>
@@ -78,6 +78,7 @@
       <div><dt>Real writing tools</dt><dd>Headings, bold, lists, checklists, quotes, links and colors.</dd></div>
       <div><dt>Order</dt><dd>Pins, tags, colors and an archive. Save a search you use often as a “smart view”.</dd></div>
       <div><dt>Reminders</dt><dd>Select a line in a note and choose a time. The notification only says “Reminder” and “Tap to view”, never your text.</dd></div>
+      <div><dt>Sync</dt><dd>The same notes on another device, over your own Wi-Fi or a server of your own. <a href="#sync">How it works</a></dd></div>
       <div><dt>Files</dt><dd>Attach a scan or a photo, up to 50 MB each. The copy in Pilcrow is encrypted.</dd></div>
       <div><dt>Logins</dt><dd>A form for site, user name, password and address, and a generator for new passwords.</dd></div>
       <div><dt>A way back</dt><dd>Up to 20 earlier versions of a note, for up to 90 days. Logins have no earlier versions. Deleted notes stay in the trash for 30 days.</dd></div>
@@ -153,8 +154,25 @@
       <p>Pilcrow turns your password into a key. It adds random data and repeats the calculation 600,000 times, which slows down anyone who tries to guess (PBKDF2-HMAC-SHA256). With that key, every note is encrypted before it is saved, in a file of its own (AES-256-GCM, a widely used standard).</p>
       <p>The key stays in memory while Pilcrow is unlocked and is dropped when it locks. On a phone, the time you chose is only checked when you open Pilcrow again, so the key stays in memory until then. The setting “Immediately” drops it when you leave the app.</p>
       <p>If you turn on the PIN or the fingerprint, a protected copy of the key is also kept in the device’s secure storage. That is handy, but a PIN is much weaker than a good password. The code from an authenticator app guards only the lock screen. It is not part of the encryption: someone who has your files and your password doesn’t need it.</p>
-      <p>There is no account and no Pilcrow server. Writing, searching, reminders and backups work without the internet.</p>
+      <p>There is no account and no Pilcrow server. <a href="#sync">Sync</a> goes over your own network or a server you choose. Writing, searching, reminders and backups work without the internet.</p>
       <p>On Windows and Linux, the encrypted files are in your Documents folder. On Android they are in the app’s own storage, and Android’s cloud backup is switched off for them. When you change phones, make a backup in Pilcrow and restore it on the new one. If the phone is lost or breaks and you have no backup somewhere else, your notes are gone.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block same" id="sync" aria-labelledby="syncs">
+  <div class="in cols">
+    <h2 id="syncs">The same notes on two devices</h2>
+    <div class="prose">
+      <p>There are two ways, and neither needs an account or a server from the maker:</p>
+      <ul>
+        <li><strong>Over your own network.</strong> Both devices are on the same Wi-Fi with Pilcrow open. One shows an address, a port and a code, you type them in on the other, and the encrypted notes go directly between them.</li>
+        <li><strong>Through a server of your own.</strong> Pilcrow keeps an encrypted copy in a folder on a WebDAV server you choose. The devices don’t have to be on at the same time.</li>
+      </ul>
+      <p>The first time, the second device asks for the password of the first one and uses it from then on. The notes of both are put together. After that you start a sync whenever you want. Notes never sync in the background. If you use a server, Pilcrow also contacts it when you delete a note for good and when it makes an automatic backup.</p>
+      <p>If you changed a note on both devices, the later change counts, and the other version is kept with the note’s earlier versions. Notes, reminders and deletions sync. Attached files, earlier versions, templates, smart views and settings don’t.</p>
+      <p>Whoever can get at the folder on the server can’t read your notes, but can try out passwords as often as they like. So use a long password that you use nowhere else. Sync is also not a backup: what you delete for good on one device goes on the other too.</p>
+      <p>This is new in version 0.5.0. Every device needs that version, and it is best to make a backup before the first sync.</p>
     </div>
   </div>
 </section>
@@ -164,7 +182,7 @@
     <h2 id="not">What it does not do</h2>
     <div class="prose">
       <ul>
-        <li><strong>No sync between devices yet.</strong> For now, an encrypted backup carries your notes to another device.</li>
+        <li><strong>No sync by itself.</strong> You start each one, and attached files don’t come along.</li>
         <li><strong>No filling in passwords</strong> on websites or in other apps.</li>
         <li><strong>No folders,</strong> no tables, and no pictures inside the text.</li>
         <li><strong>Not everything is in a backup.</strong> Notes, logins and attached files are. Reminders, templates, smart views, earlier versions, settings and PGP keys are not.</li>

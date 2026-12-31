@@ -26,7 +26,7 @@ Plain HTML and CSS. There is no build step: what is in this folder is what peopl
 
 Search all files for `CHANGE WHEN`. The places are:
 
-Pilcrow for Windows and Linux has been there since 29 December 2026 (a release of this repository, tag `pilcrow-v0.4.1`). With a new version, change the number and the two links in `pilcrow/index.html`, "Try it".
+Pilcrow for Windows and Linux has been there since 29 December 2026 (a release of this repository, now tag `pilcrow-v0.5.0`). With a new version, change the number and the two links in `pilcrow/index.html`, "Try it".
 
 1. `index.html`, near the top.
 2. `index.html`, questions: "When can I download them?" and "What will they cost?"
@@ -37,16 +37,15 @@ If only one of the two apps can be downloaded, change only its half.
 
 ## When something in the apps changes
 
-The site only says what was true in the code on 22 December 2026 (Just Notes 0.1.0, Pilcrow 0.3.0), and the downloads as of 30 December 2026 (Just Notes 0.1.1, Pilcrow 0.4.1). Change the text when one of these changes:
+The site only says what was true in the code on 22 December 2026 (Just Notes 0.1.0, Pilcrow 0.3.0), and the downloads and sync as of 31 December 2026 (Just Notes 0.1.1, Pilcrow 0.5.0). Change the text when one of these changes:
 
-- Pilcrow can sync between devices: home page (comparison and questions), Pilcrow page ("What it does not do"), Pilcrow privacy policy.
+- Sync in Pilcrow changes (by itself, attached files, an Android version to download): home page (comparison and questions), Pilcrow page ("The same notes on two devices", "What it does not do"), Pilcrow privacy policy.
 - An app starts to send or collect anything, asks for a new permission, or gets accounts: privacy policy first, with a new date, then the rest.
 - Pilcrow gets an outside security check, or the source code becomes public: home page (comparison), Pilcrow page ("Nobody outside has checked it").
 - Windows Hello is tried and unlocks Pilcrow: Pilcrow page ("It locks itself") says fingerprint only for Android.
 - More goes into a backup, or an export takes files or the trash along: Pilcrow page ("If you forget your password", "Moving in and out", "Not everything is in a backup").
 - Copied passwords are cleared reliably, or notes pinned to the home screen hide their title: Pilcrow page ("Not encrypted"), Pilcrow privacy policy.
 - Pilcrow locks itself on a phone while it is in the background: Pilcrow page ("It locks itself", "How it works underneath").
-- The copy on someone's own server can be opened on another device: Pilcrow privacy policy ("Your own server", "Your own network").
 - An iPhone, Mac or web version comes out: home page (comparison), both app pages.
 
 The facts about Simplenote and Standard Notes were checked on 22 December 2026. When you check them again, change that date in `index.html` (twice in the comparison) and in `pilcrow/index.html` (once).

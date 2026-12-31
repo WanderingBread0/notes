@@ -203,6 +203,7 @@ table { border-collapse: collapse; width: 100%; font-family: var(--sans); font-s
 }
 @media (max-width: 59.99em) and (prefers-color-scheme: dark) { .vs td.j { background: #3a311b; color: #f6e7be; } }
 .vs td > span { min-width: 0; }
+.vs td.p a { color: #5eead4; } /* the column is dark in both color schemes */
 .sources { margin-top: 2rem; font-family: var(--sans); font-size: .82em; font-variant-numeric: lining-nums; }
 .sources ol { columns: 20rem; column-gap: 2.5rem; padding-left: 1.8em; margin-top: .5rem; }
 .sources li { break-inside: avoid; margin-bottom: .3rem; padding-left: .2em; }
