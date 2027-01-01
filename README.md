@@ -28,7 +28,7 @@ Plain HTML and CSS. There is no build step: what is in this folder is what peopl
 
 Search all files for `CHANGE WHEN`. The places are:
 
-Pilcrow for Windows and Linux has been there since 29 December 2026 (a release of this repository, now tag `pilcrow-v0.5.0`). With a new version, change the number and the two links in `pilcrow/index.html`, "Try it".
+Pilcrow for Windows and Linux has been there since 29 December 2026 (a release of this repository, now tag `pilcrow-v0.5.1`). With a new version, change the number and the two links in `pilcrow/index.html`, "Try it".
 
 1. `index.html`, near the top.
 2. `index.html`, questions: "When can I download them?" and "What will they cost?"
